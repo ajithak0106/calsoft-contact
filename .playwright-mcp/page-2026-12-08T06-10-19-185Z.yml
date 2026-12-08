@@ -1,0 +1,51 @@
+- generic [ref=e8]:
+  - generic [ref=e10]:
+    - generic [ref=e11]:
+      - generic [ref=e12]: ✦ FLOWZO BUSINESS PLATFORM
+      - generic [ref=e13]:
+        - generic [ref=e14]: Create Your
+        - generic [ref=e15]:
+          - generic [ref=e16]: Flowzo Account
+          - text: Today
+      - generic [ref=e17]: New user? Join thousands of businesses scaling with our unified CRM, Calls, WhatsApp, and Ecommerce platform.
+    - img "Flowzo Orbit System" [ref=e19]
+    - generic [ref=e20]:
+      - button "Contact Us" [ref=e21] [cursor=pointer]:
+        - img [aria-hidden] [ref=e22]: phone
+      - button "Privacy Policy" [ref=e24] [cursor=pointer]:
+        - img [aria-hidden] [ref=e25]: lock
+      - button "support" [ref=e27] [cursor=pointer]:
+        - img [aria-hidden] [ref=e28]: support
+  - generic [ref=e31]:
+    - img "Flowzo" [ref=e33]
+    - generic [ref=e34]: Welcome back
+    - generic [ref=e35]: Sign in to access your Flowzo admin dashboard
+    - generic [ref=e36]:
+      - generic [ref=e39]:
+        - img [aria-hidden] [ref=e41]: person_outline
+        - generic [ref=e42]:
+          - textbox "Email or PhoneNumber" [ref=e43]:
+            - /placeholder: Enter your Email or PhoneNumber
+            - text: whatsappadmin@gmail.com
+          - generic: Email or PhoneNumber *
+      - generic [ref=e46]:
+        - img [aria-hidden] [ref=e48]: lock_outline
+        - generic [ref=e49]:
+          - textbox "Password" [ref=e50]:
+            - /placeholder: Enter your password
+            - text: Welcome@123
+          - generic: Password *
+        - button [ref=e52] [cursor=pointer]
+      - button "Sign In" [active] [ref=e58] [cursor=pointer]:
+        - generic [ref=e59]: Sign in to Dashboard →
+      - button "Forgot Password?" [ref=e61] [cursor=pointer]
+      - generic [ref=e63]: or continue with
+      - iframe [ref=e68]:
+        - button "Sign in with Google. Opens in new tab" [ref=f1e3] [cursor=pointer]:
+          - generic [ref=f1e5]: Sign in with Google
+      - button "Sign in with Company Account" [ref=e69] [cursor=pointer]
+    - generic [ref=e70]:
+      - text: New user?
+      - link "Create an account" [ref=e71] [cursor=pointer]:
+        - /url: /register
+    - generic [ref=e72]: © 2026 Flowzo ai. All rights reserved.

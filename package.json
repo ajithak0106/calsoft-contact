@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "node.js": "^0.0.1-security"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11"
+  },
+  "scripts": {
+    "test:dashboard": "playwright test tests/dashboard.spec.js --project=chromium",
+    "test:contacts": "playwright test tests/whatsapp-contact.spec.js --project=chromium --workers=1"
+  }
+}

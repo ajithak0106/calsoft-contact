@@ -1,0 +1,18 @@
+[     683ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://dev.flowzo.ai/polyfills.e3943e6fd4ca48d9.js:1
+[    2198ms] [ERROR] Not signed in with the identity provider. @ https://dev.flowzo.ai/sign-in:1
+[    6557ms] [ERROR] [GSI_LOGGER]: FedCM get() rejects with NetworkError: Error retrieving a token. @ https://accounts.google.com/gsi/client:89
+[  106269ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[  108464ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-core-1.0-SNAPSHOT/api/auth/workspaces:1
+[  108501ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-core-1.0-SNAPSHOT/api/auth/workspace/current:1
+[  110896ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[  127784ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[  147818ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[  165855ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[  201133ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[  210953ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[  215952ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[  250962ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[  395960ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[  400858ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[  411077ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[  416509ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1

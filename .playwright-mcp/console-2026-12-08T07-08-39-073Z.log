@@ -1,0 +1,13 @@
+[    2658ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://dev.flowzo.ai/polyfills.e3943e6fd4ca48d9.js:1
+[    8414ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-core-1.0-SNAPSHOT/api/auth/workspaces:1
+[    8435ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-core-1.0-SNAPSHOT/api/auth/workspace/current:1
+[    9402ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[   38198ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[   88276ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[   98360ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[  168223ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[  173402ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[  188288ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[  193432ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[  208290ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[ 4767812ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-crm-1.0-SNAPSHOT/ws-endpoint/info?t=1796718485379:1

@@ -1,0 +1,10 @@
+[    3038ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://dev.flowzo.ai/polyfills.e3943e6fd4ca48d9.js:1
+[    9077ms] [ERROR] Not signed in with the identity provider. @ https://dev.flowzo.ai/sign-in:1
+[   16956ms] [ERROR] [GSI_LOGGER]: FedCM get() rejects with NetworkError: Error retrieving a token. @ https://accounts.google.com/gsi/client:89
+[   34275ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-core-1.0-SNAPSHOT/api/auth/workspaces:1
+[   34277ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-core-1.0-SNAPSHOT/api/auth/workspace/current:1
+[   36295ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[ 2376436ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-crm-1.0-SNAPSHOT/ws-endpoint/info?t=1796712564193:1
+[ 2379691ms] [ERROR] WebSocket connection to 'wss://dev.flowzo.ai/ecom-gateway/ecom-svc-crm-1.0-SNAPSHOT/ws-endpoint/867/uozhe3vs/websocket' failed: Error in connection establishment: net::ERR_NAME_NOT_RESOLVED @ https://dev.flowzo.ai/main.a8821316301179ec.js:1225
+[ 3042113ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[ 3044032ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://dev.flowzo.ai/polyfills.e3943e6fd4ca48d9.js:1
