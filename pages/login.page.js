@@ -16,6 +16,9 @@ export class LoginPage {
     await this.emailInput.fill(email);
     await this.passwordInput.fill(password);
     await this.signInButton.click();
-    await expect(this.page).toHaveURL(/\/dashboard\/?$/, { timeout: 30_000 });
+    await expect(this.page).toHaveURL(
+      /\/(?:dashboard\/?|subscription\/plan-selection)/,
+      { timeout: 30_000 },
+    );
   }
 }

@@ -1,0 +1,34 @@
+- main [ref=e4]:
+  - generic [ref=e5]:
+    - navigation [ref=e7]:
+      - link "All1" [ref=e8] [cursor=pointer]:
+        - /url: "#?"
+      - link "Passed1" [ref=e9] [cursor=pointer]:
+        - /url: "#?q=s%3Apassed"
+      - link "Failed0" [ref=e12] [cursor=pointer]:
+        - /url: "#?q=s%3Afailed"
+      - link "Flaky0" [ref=e13] [cursor=pointer]:
+        - /url: "#?q=s%3Aflaky"
+      - link "Skipped49" [ref=e14] [cursor=pointer]:
+        - /url: "#?q=s%3Askipped"
+      - link "Speedboard" [ref=e17] [cursor=pointer]:
+        - /url: "#?speedboard"
+      - button "Settings" [ref=e20] [cursor=pointer]
+    - textbox "Search tests" [ref=e24]
+  - generic [ref=e26]:
+    - generic [ref=e27]: "Project: chromium"
+    - generic [ref=e30]: 12/8/2026, 6:10:03 PM
+    - generic [ref=e31]: "Total time: 20.6s"
+  - generic [ref=e32]:
+    - button "dashboard.spec.js" [expanded] [ref=e33] [cursor=pointer]
+    - region [ref=e36]:
+      - list [ref=e37]:
+        - listitem [ref=e38]:
+          - generic [ref=e39]:
+            - generic [ref=e44]:
+              - link "signs in and loads the admin dashboard" [ref=e45] [cursor=pointer]:
+                - /url: "#?testId=a1bb41a2bd6df77ed2f7-7516bfbfee7c516bb3e2"
+              - generic [ref=e46]: chromium
+            - generic [ref=e49]: 6.7s
+          - link "dashboard.spec.js:8" [ref=e52] [cursor=pointer]:
+            - /url: "#?testId=a1bb41a2bd6df77ed2f7-7516bfbfee7c516bb3e2"

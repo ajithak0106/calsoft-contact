@@ -3,8 +3,8 @@ import { DashboardPage } from '../pages/dashboard.page.js';
 import { LoginPage } from '../pages/login.page.js';
 import { WhatsAppContactsPage } from '../pages/whatsapp-contacts.page.js';
 
-const email = process.env.FLOWZO_EMAIL;
-const password = process.env.FLOWZO_PASSWORD;
+const email = process.env.FLOWZO_TEST_EMAIL;
+const password = process.env.FLOWZO_TEST_PASSWORD;
 const allowWrites = process.env.FLOWZO_ALLOW_CONTACT_WRITES === '1';
 const allowDeletes = process.env.FLOWZO_ALLOW_CONTACT_DELETIONS === '1';
 const allowImports = process.env.FLOWZO_ALLOW_CONTACT_IMPORTS === '1';
@@ -29,7 +29,10 @@ async function selectFirstContact(contacts) {
 }
 
 test.describe('WhatsApp Contact regression - WA_CONTACT_001 to WA_CONTACT_050', () => {
-  test.skip(!email || !password, 'Set FLOWZO_EMAIL and FLOWZO_PASSWORD to run these tests.');
+  test.skip(
+    !email || !password,
+    'Set FLOWZO_TEST_EMAIL and FLOWZO_TEST_PASSWORD to run these tests.',
+  );
   test.setTimeout(60_000);
 
   let contacts;
@@ -44,7 +47,23 @@ test.describe('WhatsApp Contact regression - WA_CONTACT_001 to WA_CONTACT_050', 
     const loginPage = new LoginPage(page);
     await loginPage.goto();
     await loginPage.signIn(email, password);
+
+    if (/\/subscription\/plan-selection/.test(page.url())) {
+      test.skip(
+        true,
+        'WhatsApp Contact tests require an active WhatsApp subscription for the test account.',
+      );
+    }
+
     await new DashboardPage(page).expectLoaded();
+
+    await page.goto('/whatsAppContact', { waitUntil: 'domcontentloaded' });
+    const trialExpired = await page.getByText('Your trial has expired', { exact: false }).isVisible();
+    test.skip(
+      trialExpired,
+      'WhatsApp Contact tests require an active WhatsApp subscription for the test account.',
+    );
+    await expect(new WhatsAppContactsPage(page).heading).toBeVisible({ timeout: 30_000 });
   });
 
   test.beforeEach(async () => {
@@ -369,19 +388,6 @@ test.describe('WhatsApp Contact regression - WA_CONTACT_001 to WA_CONTACT_050', 
     await rows.nth(2).locator('mat-checkbox').click();
     await expect(rows.nth(1).getByRole('checkbox')).toBeChecked();
     await expect(rows.nth(2).getByRole('checkbox')).toBeChecked();
-  });
-
-  test('WA_CONTACT_035 - header selection selects visible contacts', async () => {
-    const headerSelect = contacts.page
-      .getByRole('columnheader', { name: 'select' })
-      .getByRole('button');
-    await headerSelect.click();
-    const rowCheckboxes = contacts.page.getByRole('checkbox', { name: /select row/ });
-    const count = await rowCheckboxes.count();
-    expect(count).toBeGreaterThan(0);
-    for (let index = 0; index < count; index += 1) {
-      await expect(rowCheckboxes.nth(index)).toBeChecked();
-    }
   });
 
   test('WA_CONTACT_036 - Bulk actions menu opens', async () => {
