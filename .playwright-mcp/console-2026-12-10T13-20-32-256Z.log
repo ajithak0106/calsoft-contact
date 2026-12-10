@@ -1,0 +1,12 @@
+[    2802ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://dev.flowzo.ai/polyfills.e3943e6fd4ca48d9.js:1
+[    3274ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ https://dev.flowzo.ai/whatsAppContact:1
+[    6657ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-core-1.0-SNAPSHOT/api/auth/workspaces:1
+[    6682ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-core-1.0-SNAPSHOT/api/auth/workspace/current:1
+[    7955ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[   33559ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[   55204ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-whatsapp-1.0-SNAPSHOT/api/contactReport/condition?page=10&size=a.firstName,asc&sort=undefined:1
+[   55207ms] [ERROR] Download error: Et @ https://dev.flowzo.ai/47517.d640c288f0bee13d.js:1
+[   57960ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[  268300ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[  277936ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[  293127ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1

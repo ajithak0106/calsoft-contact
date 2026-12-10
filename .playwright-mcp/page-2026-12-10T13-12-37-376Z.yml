@@ -1,0 +1,290 @@
+- generic [ref=f9e1]:
+  - generic [ref=f9e2]:
+    - navigation [ref=f9e3]:
+      - list [ref=f9e6]:
+        - listitem [ref=f9e7]:
+          - link "Home" [ref=f9e8] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=f9e9]:
+          - link "My page" [ref=f9e10] [cursor=pointer]:
+            - /url: /my/page
+        - listitem [ref=f9e11]:
+          - link "Projects" [ref=f9e12] [cursor=pointer]:
+            - /url: /projects
+        - listitem [ref=f9e13]:
+          - link "Help" [ref=f9e14] [cursor=pointer]:
+            - /url: https://www.redmine.org/guide
+      - link [ref=f9e17] [cursor=pointer]:
+        - /url: "#"
+        - img [ref=f9e18]: AK
+    - generic [ref=f9e19]:
+      - generic [ref=f9e20]:
+        - generic [ref=f9e21]:
+          - generic [ref=f9e22]:
+            - link "Search" [ref=f9e23] [cursor=pointer]:
+              - /url: /projects/calsoft-v3/search
+            - text: ":"
+          - textbox "Search:" [ref=f9e24]
+        - generic [ref=f9e25]:
+          - generic [ref=f9e26] [cursor=pointer]: Calsoft-v3
+          - text: ✓ ✓
+      - heading "Calsoft-v3" [level=1] [ref=f9e27]
+      - list [ref=f9e30]:
+        - listitem [ref=f9e31]:
+          - link "+" [ref=f9e32] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=f9e33]:
+          - link "Overview" [ref=f9e34] [cursor=pointer]:
+            - /url: /projects/calsoft-v3
+        - listitem [ref=f9e35]:
+          - link "Activity" [ref=f9e36] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/activity
+        - listitem [ref=f9e37]:
+          - link "Issues" [ref=f9e38] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/issues
+        - listitem [ref=f9e39]:
+          - link "Spent time" [ref=f9e40] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/time_entries
+        - listitem [ref=f9e41]:
+          - link "Gantt" [ref=f9e42] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/issues/gantt
+        - listitem [ref=f9e43]:
+          - link "Calendar" [ref=f9e44] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/issues/calendar
+        - listitem [ref=f9e45]:
+          - link "News" [ref=f9e46] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/news
+        - listitem [ref=f9e47]:
+          - link "Documents" [ref=f9e48] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/documents
+        - listitem [ref=f9e49]:
+          - link "Wiki" [ref=f9e50] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/wiki
+        - listitem [ref=f9e51]:
+          - link "Files" [ref=f9e52] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/files
+        - listitem [ref=f9e53]:
+          - link "Settings" [ref=f9e54] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/settings
+    - generic [ref=f9e56]:
+      - 'heading "Bug #8033" [level=2] [ref=f9e57]'
+      - generic [ref=f9e58]:
+        - generic [ref=f9e59]:
+          - group "Change properties" [ref=f9e60]:
+            - generic [ref=f9e62]:
+              - paragraph [ref=f9e63]:
+                - generic [ref=f9e64]: Project *
+                - combobox "Project *" [ref=f9e65]:
+                  - option "Quality Assurance (QA) team"
+                  - option "Calsoft-siru"
+                  - option "Calsoft-v3" [selected]
+                  - option "Flowzo-new Admin"
+                  - option "QA - Testing"
+              - paragraph [ref=f9e66]:
+                - generic [ref=f9e67]: Tracker *
+                - combobox "Tracker *" [ref=f9e68]:
+                  - option "Bug" [selected]
+                  - option "Feature"
+                  - option "Support"
+                  - option "Task"
+                  - option "Dev-completed"
+              - paragraph [ref=f9e69]:
+                - generic [ref=f9e70]: Subject *
+                - textbox "Subject *" [active] [ref=f9e71]: WhatsApp Contact – invalid mobile inputs show no validation (WA_CONTACT_011, 012)
+              - paragraph [ref=f9e72]:
+                - generic [ref=f9e73]: Description
+                - text: pre
+                - link "Edit" [ref=f9e74] [cursor=pointer]:
+                  - /url: "#"
+              - generic [ref=f9e79]:
+                - generic [ref=f9e80]:
+                  - paragraph [ref=f9e81]:
+                    - generic [ref=f9e82]: Status *
+                    - combobox "Status *" [ref=f9e83]:
+                      - option "In Progress"
+                      - option "Resolved"
+                      - option "Re-open"
+                      - option "Closed" [selected]
+                  - paragraph [ref=f9e84]:
+                    - generic [ref=f9e85]: Priority *
+                    - combobox "Priority *" [ref=f9e86]:
+                      - option "Low"
+                      - option "Normal" [selected]
+                      - option "High"
+                      - option "Urgent"
+                      - option "Immediate"
+                  - paragraph [ref=f9e87]:
+                    - generic [ref=f9e88]: Assignee
+                    - combobox "Assignee" [ref=f9e89]:
+                      - option
+                      - option "<< me >>"
+                      - option "ajithkumar K"
+                      - option "ajithkumar K"
+                      - option "ashokbalaji B"
+                      - option "Baladurga Baladurga"
+                      - option "balaji E" [selected]
+                      - option "balamurugan V"
+                      - option "deepakraj P"
+                      - option "dharani dharani"
+                      - option "Dharanidharan Dharanidharan"
+                      - option "guruprasanth S"
+                      - option "iyswaryalakshmi K"
+                      - option "kareshma V"
+                      - option "kiswar kiswar"
+                      - option "latchaya V"
+                      - option "MD Farooq"
+                      - option "nandhini v"
+                      - option "nelson m"
+                      - option "parkavan p"
+                      - option "Prabhu B"
+                      - option "prathap S"
+                      - option "Praveen V"
+                      - option "Pravin S"
+                      - option "priya m"
+                      - option "reeta reeta"
+                      - option "santhosh DT"
+                      - option "satheesh r"
+                      - option "siva siva"
+                      - option "yeshwanth V"
+                    - link "Assign to me" [ref=f9e90] [cursor=pointer]:
+                      - /url: "#"
+                - generic [ref=f9e91]:
+                  - paragraph [ref=f9e92]:
+                    - generic [ref=f9e93]: Parent task
+                    - textbox "Parent task" [ref=f9e94]
+                  - paragraph [ref=f9e95]:
+                    - generic [ref=f9e96]: Start date
+                    - textbox "Start date" [ref=f9e97]
+                  - paragraph [ref=f9e98]:
+                    - generic [ref=f9e99]: Due date
+                    - textbox "Due date" [ref=f9e100]
+                  - paragraph [ref=f9e101]:
+                    - generic [ref=f9e102]: Estimated time
+                    - textbox "Estimated time" [ref=f9e103]:
+                      - /placeholder: h:mm
+                    - text: Hours
+                  - paragraph [ref=f9e104]:
+                    - generic [ref=f9e105]: "% Done"
+                    - combobox "% Done" [ref=f9e106]:
+                      - option "0 %" [selected]
+                      - option "10 %"
+                      - option "20 %"
+                      - option "30 %"
+                      - option "40 %"
+                      - option "50 %"
+                      - option "60 %"
+                      - option "70 %"
+                      - option "80 %"
+                      - option "90 %"
+                      - option "100 %"
+          - group "Log time" [ref=f9e107]:
+            - generic [ref=f9e109]:
+              - paragraph [ref=f9e111]:
+                - generic [ref=f9e112]: Spent time
+                - textbox "Spent time" [ref=f9e113]:
+                  - /placeholder: h:mm
+                - text: Hours
+              - paragraph [ref=f9e115]:
+                - generic [ref=f9e116]: Activity
+                - combobox "Activity" [ref=f9e117]:
+                  - option "--- Please select ---" [selected]
+                  - option "Design"
+                  - option "Development"
+            - paragraph [ref=f9e118]:
+              - generic [ref=f9e119]: Comment
+              - textbox "Comment" [ref=f9e120]
+          - group "Notes" [ref=f9e121]:
+            - generic [ref=f9e123]:
+              - list [ref=f9e125]:
+                - listitem [ref=f9e126]:
+                  - link "Edit" [ref=f9e127] [cursor=pointer]:
+                    - /url: "#"
+                - listitem [ref=f9e128]:
+                  - link "Preview" [ref=f9e129] [cursor=pointer]:
+                    - /url: "#"
+                - listitem [ref=f9e130]:
+                  - generic [ref=f9e131]:
+                    - button "Strong (Ctrl+B)" [ref=f9e132] [cursor=pointer]
+                    - button "Italic (Ctrl+I)" [ref=f9e133] [cursor=pointer]
+                    - button "Underline (Ctrl+U)" [ref=f9e134] [cursor=pointer]
+                    - button "Deleted" [ref=f9e135] [cursor=pointer]
+                    - button "Inline Code" [ref=f9e136] [cursor=pointer]
+                    - button "Heading 1" [ref=f9e137] [cursor=pointer]
+                    - button "Heading 2" [ref=f9e138] [cursor=pointer]
+                    - button "Heading 3" [ref=f9e139] [cursor=pointer]
+                    - button "Unordered list" [ref=f9e140] [cursor=pointer]
+                    - button "Ordered list" [ref=f9e141] [cursor=pointer]
+                    - button "Task list" [ref=f9e142] [cursor=pointer]
+                    - button "Quote" [ref=f9e143] [cursor=pointer]
+                    - button "Remove Quote" [ref=f9e144] [cursor=pointer]
+                    - button "Table" [ref=f9e145] [cursor=pointer]
+                    - button "pre" [ref=f9e146] [cursor=pointer]
+                    - button "Highlighted code" [ref=f9e147] [cursor=pointer]
+                    - button "Link to a Wiki page" [ref=f9e148] [cursor=pointer]
+                    - button "Image" [ref=f9e149] [cursor=pointer]
+                    - button "Help" [ref=f9e150] [cursor=pointer]
+              - textbox [ref=f9e152]
+            - checkbox "Private notes" [ref=f9e153]
+            - text: Private notes
+          - group "Files" [ref=f9e154]:
+            - link "Edit attached files" [ref=f9e157] [cursor=pointer]:
+              - /url: "#"
+            - generic [ref=f9e160]:
+              - button "Choose File" [ref=f9e161]
+              - text: "(Maximum size: 5 MB)"
+        - button "Submit" [ref=f9e162] [cursor=pointer]
+        - link "Cancel" [ref=f9e163] [cursor=pointer]:
+          - /url: /issues/8033
+    - generic [ref=f9e164]:
+      - text: Powered by
+      - link "Redmine" [ref=f9e165] [cursor=pointer]:
+        - /url: https://www.redmine.org/
+      - text: © 2006-2026 Jean-Philippe Lang
+    - generic [ref=f9e213]: Loading...
+  - log [ref=f9e166]
+  - log [ref=f9e167]
+  - log [ref=f9e168]
+  - log [ref=f9e169]
+  - log [ref=f9e170]
+  - log [ref=f9e171]
+  - log [ref=f9e172]
+  - log [ref=f9e173]
+  - log [ref=f9e174]
+  - log [ref=f9e175]
+  - log [ref=f9e176]
+  - log [ref=f9e177]
+  - log [ref=f9e178]
+  - log [ref=f9e179]
+  - log [ref=f9e180]
+  - log [ref=f9e181]
+  - log [ref=f9e182]
+  - log [ref=f9e183]
+  - log [ref=f9e184]
+  - log [ref=f9e185]
+  - log [ref=f9e186]
+  - log [ref=f9e187]
+  - log [ref=f9e188]
+  - log [ref=f9e189]
+  - log [ref=f9e190]
+  - log [ref=f9e191]
+  - log [ref=f9e192]
+  - log [ref=f9e193]
+  - log [ref=f9e194]
+  - log [ref=f9e195]
+  - log [ref=f9e196]
+  - log [ref=f9e197]
+  - log [ref=f9e198]
+  - log [ref=f9e199]
+  - log [ref=f9e200]
+  - log [ref=f9e201]
+  - log [ref=f9e202]
+  - log [ref=f9e203]
+  - log [ref=f9e204]
+  - log [ref=f9e205]
+  - log [ref=f9e206]
+  - log [ref=f9e207]
+  - log [ref=f9e208]
+  - log [ref=f9e209]
+  - log [ref=f9e210]
+  - log [ref=f9e211]
+  - status [ref=f9e212]

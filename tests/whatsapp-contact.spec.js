@@ -28,7 +28,7 @@ async function selectFirstContact(contacts) {
   return row;
 }
 
-test.describe('WhatsApp Contact regression - WA_CONTACT_001 to WA_CONTACT_050', () => {
+test.describe('WhatsApp Contact regression - WA_CONTACT_001 to WA_CONTACT_052', () => {
   test.skip(
     !email || !password,
     'Set FLOWZO_TEST_EMAIL and FLOWZO_TEST_PASSWORD to run these tests.',
@@ -109,6 +109,45 @@ test.describe('WhatsApp Contact regression - WA_CONTACT_001 to WA_CONTACT_050', 
     ]) {
       await expect(field).toBeVisible();
     }
+  });
+
+  test('WA_CONTACT_005 - create contact with valid mandatory data', async () => {
+    test.skip(!allowWrites, 'Set FLOWZO_ALLOW_CONTACT_WRITES=1 to enable contact creation tests.');
+    const mobile = uniqueMobileNumber();
+    mobilesToClean.push(mobile);
+    await createContact(page, contacts, { mobile });
+  });
+
+  test('WA_CONTACT_006 - create contact with first name', async () => {
+    test.skip(!allowWrites, 'Set FLOWZO_ALLOW_CONTACT_WRITES=1 to enable contact creation tests.');
+    const mobile = uniqueMobileNumber();
+    mobilesToClean.push(mobile);
+    const row = contacts.rowForMobile(mobile);
+    await createContact(page, contacts, { mobile, firstName: 'Regression' });
+    await expect(row).toContainText('Regression');
+  });
+
+  test('WA_CONTACT_007 - create contact with last name', async () => {
+    test.skip(!allowWrites, 'Set FLOWZO_ALLOW_CONTACT_WRITES=1 to enable contact creation tests.');
+    const mobile = uniqueMobileNumber();
+    mobilesToClean.push(mobile);
+    const row = contacts.rowForMobile(mobile);
+    await createContact(page, contacts, { mobile, lastName: 'ContactTest' });
+    await expect(row).toContainText('ContactTest');
+  });
+
+  test('WA_CONTACT_008 - create contact with first and last name', async () => {
+    test.skip(!allowWrites, 'Set FLOWZO_ALLOW_CONTACT_WRITES=1 to enable contact creation tests.');
+    const mobile = uniqueMobileNumber();
+    mobilesToClean.push(mobile);
+    const row = contacts.rowForMobile(mobile);
+    await createContact(page, contacts, {
+      mobile,
+      firstName: 'Regression',
+      lastName: 'ContactTest',
+    });
+    await expect(row).toContainText('Regression');
+    await expect(row).toContainText('ContactTest');
   });
 
   test('WA_CONTACT_009 - mobile number is required', async () => {
@@ -207,134 +246,28 @@ test.describe('WhatsApp Contact regression - WA_CONTACT_001 to WA_CONTACT_050', 
     await expect(contacts.page.getByRole('combobox', { name: /Language Code English \(en\)/ })).toBeVisible();
   });
 
-  test.describe('Contact creation - guarded', () => {
+  test('WA_CONTACT_020 - save contact without a language code', async () => {
     test.skip(!allowWrites, 'Set FLOWZO_ALLOW_CONTACT_WRITES=1 to enable contact creation tests.');
+    const mobile = uniqueMobileNumber();
+    mobilesToClean.push(mobile);
+    await contacts.openAddContact();
+    await contacts.fillContact({ mobile, language: undefined });
+    await contacts.saveContact();
+    const row = contacts.rowForMobile(mobile);
+    if (await row.count()) {
+      await expect(row).toBeVisible();
+    } else {
+      await expect(contacts.page.getByText(/language/i).last()).toBeVisible();
+    }
+  });
 
-    test('WA_CONTACT_005 - create contact with valid mandatory data', async () => {
-      const mobile = uniqueMobileNumber();
-      mobilesToClean.push(mobile);
-      await createContact(page, contacts, { mobile });
-    });
-
-    test('WA_CONTACT_006 - create contact with first name', async () => {
-      const mobile = uniqueMobileNumber();
-      mobilesToClean.push(mobile);
-      const row = contacts.rowForMobile(mobile);
-      await createContact(page, contacts, { mobile, firstName: 'Regression' });
-      await expect(row).toContainText('Regression');
-    });
-
-    test('WA_CONTACT_007 - create contact with last name', async () => {
-      const mobile = uniqueMobileNumber();
-      mobilesToClean.push(mobile);
-      const row = contacts.rowForMobile(mobile);
-      await createContact(page, contacts, { mobile, lastName: 'ContactTest' });
-      await expect(row).toContainText('ContactTest');
-    });
-
-    test('WA_CONTACT_008 - create contact with first and last name', async () => {
-      const mobile = uniqueMobileNumber();
-      mobilesToClean.push(mobile);
-      const row = contacts.rowForMobile(mobile);
-      await createContact(page, contacts, {
-        mobile,
-        firstName: 'Regression',
-        lastName: 'ContactTest',
-      });
-      await expect(row).toContainText('Regression');
-      await expect(row).toContainText('ContactTest');
-    });
-
-    test('WA_CONTACT_020 - save contact without a language code', async () => {
-      const mobile = uniqueMobileNumber();
-      mobilesToClean.push(mobile);
-      await contacts.openAddContact();
-      await contacts.fillContact({ mobile, language: undefined });
-      await contacts.saveContact();
-      const row = contacts.rowForMobile(mobile);
-      if (await row.count()) {
-        await expect(row).toBeVisible();
-      } else {
-        await expect(contacts.page.getByText(/language/i).last()).toBeVisible();
-      }
-    });
-
-    test('WA_CONTACT_021 - create contact with a valid email address', async () => {
-      const mobile = uniqueMobileNumber();
-      mobilesToClean.push(mobile);
-      const row = contacts.rowForMobile(mobile);
-      await createContact(page, contacts, { mobile, email: `contact-${mobile}@example.com` });
-      await expect(row).toContainText(`contact-${mobile}@example.com`);
-    });
-
-    test('WA_CONTACT_025 - create contact assigned to a group', async () => {
-      const mobile = uniqueMobileNumber();
-      mobilesToClean.push(mobile);
-      await contacts.openAddContact();
-      await contacts.fillContact({ mobile, group: 'test' });
-      await contacts.saveContact();
-      await expect(contacts.rowForMobile(mobile)).toBeVisible();
-    });
-
-    test('WA_CONTACT_026 - create contact with all fields', async () => {
-      const mobile = uniqueMobileNumber();
-      mobilesToClean.push(mobile);
-      const row = contacts.rowForMobile(mobile);
-      await createContact(page, contacts, {
-        mobile,
-        firstName: 'Regression',
-        lastName: 'FullContact',
-        email: `contact-${mobile}@example.com`,
-        language: 'English (en)',
-        group: 'test',
-      });
-      await expect(row).toContainText('Regression');
-      await expect(row).toContainText('FullContact');
-      await expect(row).toContainText(`contact-${mobile}@example.com`);
-      await expect(row).toContainText(`91${mobile}`);
-    });
-
-    test('WA_CONTACT_027 - duplicate mobile number is rejected', async () => {
-      const mobile = uniqueMobileNumber();
-      mobilesToClean.push(mobile);
-      await createContact(page, contacts, { mobile });
-      await contacts.openAddContact();
-      await contacts.fillContact({ mobile });
-      await contacts.saveContact();
-      await expect(contacts.page).toHaveURL(/\/whatsAppContact\/add-edit-contact\/0\/?$/);
-      await expect(contacts.page.getByText(/already exists|duplicate/i).last()).toBeVisible();
-    });
-
-    test('WA_CONTACT_028 - Save creates a valid contact', async () => {
-      const mobile = uniqueMobileNumber();
-      mobilesToClean.push(mobile);
-      await createContact(page, contacts, { mobile });
-    });
-
-    test('WA_CONTACT_031 - newly created contact appears in the list', async () => {
-      const mobile = uniqueMobileNumber();
-      mobilesToClean.push(mobile);
-      await createContact(page, contacts, { mobile, firstName: 'NewContact' });
-      await expect(contacts.rowForMobile(mobile)).toContainText('NewContact');
-    });
-
-    test('WA_CONTACT_032 - saved contact details match the list row', async () => {
-      const mobile = uniqueMobileNumber();
-      const emailAddress = `contact-${mobile}@example.com`;
-      mobilesToClean.push(mobile);
-      const row = contacts.rowForMobile(mobile);
-      await createContact(page, contacts, {
-        mobile,
-        firstName: 'Saved',
-        lastName: 'Details',
-        email: emailAddress,
-        language: 'English (en)',
-      });
-      await expect(row).toContainText('Saved');
-      await expect(row).toContainText('Details');
-      await expect(row).toContainText(emailAddress);
-      await expect(row).toContainText(`91${mobile}`);
-    });
+  test('WA_CONTACT_021 - create contact with a valid email address', async () => {
+    test.skip(!allowWrites, 'Set FLOWZO_ALLOW_CONTACT_WRITES=1 to enable contact creation tests.');
+    const mobile = uniqueMobileNumber();
+    mobilesToClean.push(mobile);
+    const row = contacts.rowForMobile(mobile);
+    await createContact(page, contacts, { mobile, email: `contact-${mobile}@example.com` });
+    await expect(row).toContainText(`contact-${mobile}@example.com`);
   });
 
   test('WA_CONTACT_022 - invalid email address shows validation', async () => {
@@ -365,6 +298,54 @@ test.describe('WhatsApp Contact regression - WA_CONTACT_001 to WA_CONTACT_050', 
     await expect(contacts.page.getByRole('option', { name: 'test', exact: true }).first()).toBeVisible();
   });
 
+  test('WA_CONTACT_025 - create contact assigned to a group', async () => {
+    test.skip(!allowWrites, 'Set FLOWZO_ALLOW_CONTACT_WRITES=1 to enable contact creation tests.');
+    const mobile = uniqueMobileNumber();
+    mobilesToClean.push(mobile);
+    await contacts.openAddContact();
+    await contacts.fillContact({ mobile, group: 'test' });
+    await contacts.saveContact();
+    await expect(contacts.rowForMobile(mobile)).toBeVisible();
+  });
+
+  test('WA_CONTACT_026 - create contact with all fields', async () => {
+    test.skip(!allowWrites, 'Set FLOWZO_ALLOW_CONTACT_WRITES=1 to enable contact creation tests.');
+    const mobile = uniqueMobileNumber();
+    mobilesToClean.push(mobile);
+    const row = contacts.rowForMobile(mobile);
+    await createContact(page, contacts, {
+      mobile,
+      firstName: 'Regression',
+      lastName: 'FullContact',
+      email: `contact-${mobile}@example.com`,
+      language: 'English (en)',
+      group: 'test',
+    });
+    await expect(row).toContainText('Regression');
+    await expect(row).toContainText('FullContact');
+    await expect(row).toContainText(`contact-${mobile}@example.com`);
+    await expect(row).toContainText(`91${mobile}`);
+  });
+
+  test('WA_CONTACT_027 - duplicate mobile number is rejected', async () => {
+    test.skip(!allowWrites, 'Set FLOWZO_ALLOW_CONTACT_WRITES=1 to enable contact creation tests.');
+    const mobile = uniqueMobileNumber();
+    mobilesToClean.push(mobile);
+    await createContact(page, contacts, { mobile });
+    await contacts.openAddContact();
+    await contacts.fillContact({ mobile });
+    await contacts.saveContact();
+    await expect(contacts.page).toHaveURL(/\/whatsAppContact\/add-edit-contact\/0\/?$/);
+    await expect(contacts.page.getByText(/already exists|duplicate/i).last()).toBeVisible();
+  });
+
+  test('WA_CONTACT_028 - Save creates a valid contact', async () => {
+    test.skip(!allowWrites, 'Set FLOWZO_ALLOW_CONTACT_WRITES=1 to enable contact creation tests.');
+    const mobile = uniqueMobileNumber();
+    mobilesToClean.push(mobile);
+    await createContact(page, contacts, { mobile });
+  });
+
   test('WA_CONTACT_029 - empty form save displays required validation', async () => {
     await contacts.openAddContact();
     await contacts.saveContact();
@@ -375,6 +356,33 @@ test.describe('WhatsApp Contact regression - WA_CONTACT_001 to WA_CONTACT_050', 
     await contacts.openAddContact();
     await contacts.goBackFromAddContact();
     await expect(contacts.page).toHaveURL(/\/whatsAppContact\/?$/);
+  });
+
+  test('WA_CONTACT_031 - newly created contact appears in the list', async () => {
+    test.skip(!allowWrites, 'Set FLOWZO_ALLOW_CONTACT_WRITES=1 to enable contact creation tests.');
+    const mobile = uniqueMobileNumber();
+    mobilesToClean.push(mobile);
+    await createContact(page, contacts, { mobile, firstName: 'NewContact' });
+    await expect(contacts.rowForMobile(mobile)).toContainText('NewContact');
+  });
+
+  test('WA_CONTACT_032 - saved contact details match the list row', async () => {
+    test.skip(!allowWrites, 'Set FLOWZO_ALLOW_CONTACT_WRITES=1 to enable contact creation tests.');
+    const mobile = uniqueMobileNumber();
+    const emailAddress = `contact-${mobile}@example.com`;
+    mobilesToClean.push(mobile);
+    const row = contacts.rowForMobile(mobile);
+    await createContact(page, contacts, {
+      mobile,
+      firstName: 'Saved',
+      lastName: 'Details',
+      email: emailAddress,
+      language: 'English (en)',
+    });
+    await expect(row).toContainText('Saved');
+    await expect(row).toContainText('Details');
+    await expect(row).toContainText(emailAddress);
+    await expect(row).toContainText(`91${mobile}`);
   });
 
   test('WA_CONTACT_033 - a contact row checkbox can be selected', async () => {
@@ -417,6 +425,26 @@ test.describe('WhatsApp Contact regression - WA_CONTACT_001 to WA_CONTACT_050', 
     await contacts.cancelConfirmation();
   });
 
+  test.describe('Selected-contact deletion - guarded', () => {
+    test.skip(
+      !allowWrites || !allowDeletes,
+      'Set FLOWZO_ALLOW_CONTACT_WRITES=1 and FLOWZO_ALLOW_CONTACT_DELETIONS=1 to enable deletion tests.',
+    );
+
+    test('WA_CONTACT_040 - delete the test-created selected contact after confirmation', async () => {
+      const mobile = uniqueMobileNumber();
+      mobilesToClean.push(mobile);
+      await createContact(page, contacts, { mobile, firstName: 'DeleteMe' });
+      const row = contacts.rowForMobile(mobile);
+      await row.locator('mat-checkbox').click();
+      await contacts.page.getByRole('button', { name: 'Bulk actions' }).click();
+      await contacts.page.getByText(/Delete Selected/i).last().click();
+      await contacts.confirmAction();
+      await expect(row).toHaveCount(0);
+      mobilesToClean = [];
+    });
+  });
+
   test('WA_CONTACT_041 - cancelling selected-contact deletion preserves the contact', async () => {
     const row = await selectFirstContact(contacts);
     const mobile = (await row.innerText()).match(/\b\d{10,15}\b/)?.[0];
@@ -443,6 +471,31 @@ test.describe('WhatsApp Contact regression - WA_CONTACT_001 to WA_CONTACT_050', 
     await contacts.openImport();
     await expect(contacts.page.getByRole('button', { name: 'Choose File' })).toBeVisible();
     await expect(contacts.importExcelPanel.getByRole('button', { name: 'Next', exact: true })).toBeVisible();
+  });
+
+  test.describe('Excel imports - guarded', () => {
+    test.skip(!allowImports, 'Set FLOWZO_ALLOW_CONTACT_IMPORTS=1 to enable contact-import tests.');
+
+    test('WA_CONTACT_045 - import valid contact Excel data', async () => {
+      const file = process.env.FLOWZO_VALID_CONTACT_FILE;
+      test.skip(!file, 'Set FLOWZO_VALID_CONTACT_FILE to an approved valid contact workbook.');
+      await contacts.openImport();
+      await contacts.page.locator('input[type="file"]').setInputFiles(file);
+      await contacts.importExcelPanel.getByRole('button', { name: 'Upload', exact: true }).click();
+      await contacts.importExcelPanel.getByRole('button', { name: 'Next', exact: true }).click();
+      await expect(contacts.importMapperPanel).toBeVisible();
+      await expect(contacts.importMapperPanel.getByRole('button', { name: 'Next', exact: true })).toBeVisible();
+    });
+
+    test('WA_CONTACT_046 - invalid mobile numbers in Excel are rejected', async () => {
+      const file = process.env.FLOWZO_INVALID_CONTACT_FILE;
+      test.skip(!file, 'Set FLOWZO_INVALID_CONTACT_FILE to an approved workbook with invalid mobile data.');
+      await contacts.openImport();
+      await contacts.page.locator('input[type="file"]').setInputFiles(file);
+      await contacts.importExcelPanel.getByRole('button', { name: 'Upload', exact: true }).click();
+      await contacts.importExcelPanel.getByRole('button', { name: 'Next', exact: true }).click();
+      await expect(contacts.page.getByText(/invalid|error|mobile|phone/i).last()).toBeVisible();
+    });
   });
 
   test('WA_CONTACT_047 - Items per Page options are available', async () => {
@@ -475,46 +528,24 @@ test.describe('WhatsApp Contact regression - WA_CONTACT_001 to WA_CONTACT_050', 
     await expect(phoneHeader).toHaveAttribute('aria-sort', /ascending|descending/);
   });
 
-  test.describe('Selected-contact deletion - guarded', () => {
-    test.skip(
-      !allowWrites || !allowDeletes,
-      'Set FLOWZO_ALLOW_CONTACT_WRITES=1 and FLOWZO_ALLOW_CONTACT_DELETIONS=1 to enable deletion tests.',
-    );
-
-    test('WA_CONTACT_040 - delete the test-created selected contact after confirmation', async () => {
-      const mobile = uniqueMobileNumber();
-      mobilesToClean.push(mobile);
-      await createContact(page, contacts, { mobile, firstName: 'DeleteMe' });
-      const row = contacts.rowForMobile(mobile);
-      await row.locator('mat-checkbox').click();
-      await contacts.page.getByRole('button', { name: 'Bulk actions' }).click();
-      await contacts.page.getByText(/Delete Selected/i).last().click();
-      await contacts.confirmAction();
-      await expect(row).toHaveCount(0);
-      mobilesToClean = [];
-    });
+  test('WA_CONTACT_051 - Download exports the contact list', async () => {
+    const downloadPromise = contacts.page.waitForEvent('download', { timeout: 10_000 });
+    await contacts.page.getByRole('button', { name: 'Download', exact: true }).click();
+    const exportDialog = contacts.page.getByRole('dialog');
+    await exportDialog.getByRole('button', { name: 'OK', exact: true }).click();
+    await expect(exportDialog).toHaveCount(0);
+    const download = await downloadPromise;
+    expect(download.suggestedFilename()).toMatch(/\.(csv|xlsx?|xls)$/i);
   });
 
-  test.describe('Excel imports - guarded', () => {
-    test.skip(!allowImports, 'Set FLOWZO_ALLOW_CONTACT_IMPORTS=1 to enable contact-import tests.');
-
-    test('WA_CONTACT_045 - import valid contact Excel data', async () => {
-      const file = process.env.FLOWZO_VALID_CONTACT_FILE;
-      test.skip(!file, 'Set FLOWZO_VALID_CONTACT_FILE to an approved valid contact workbook.');
-      await contacts.openImport();
-      await contacts.page.locator('input[type="file"]').setInputFiles(file);
-      await contacts.importExcelPanel.getByRole('button', { name: 'Next', exact: true }).click();
-      await expect(contacts.importMapperPanel).toBeVisible();
-      await expect(contacts.importMapperPanel.getByRole('button', { name: 'Next', exact: true })).toBeVisible();
-    });
-
-    test('WA_CONTACT_046 - invalid mobile numbers in Excel are rejected', async () => {
-      const file = process.env.FLOWZO_INVALID_CONTACT_FILE;
-      test.skip(!file, 'Set FLOWZO_INVALID_CONTACT_FILE to an approved workbook with invalid mobile data.');
-      await contacts.openImport();
-      await contacts.page.locator('input[type="file"]').setInputFiles(file);
-      await contacts.importExcelPanel.getByRole('button', { name: 'Next', exact: true }).click();
-      await expect(contacts.page.getByText(/invalid|error|mobile|phone/i).last()).toBeVisible();
-    });
+  test('WA_CONTACT_052 - save a grouped contact without dismissing the group overlay', async () => {
+    test.skip(!allowWrites, 'Set FLOWZO_ALLOW_CONTACT_WRITES=1 to create and clean up a test contact.');
+    const mobile = uniqueMobileNumber();
+    mobilesToClean.push(mobile);
+    await contacts.openAddContact();
+    await contacts.mobileInput.fill(mobile);
+    await contacts.selectOption(contacts.contactGroupSelect, 'test');
+    await contacts.saveButton.click({ timeout: 5_000 });
+    await expect(contacts.rowForMobile(mobile)).toBeVisible();
   });
 });

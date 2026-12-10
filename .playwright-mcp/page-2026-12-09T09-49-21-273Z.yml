@@ -1,0 +1,323 @@
+- generic [active] [ref=f24e1]:
+  - generic [ref=f24e2]:
+    - navigation [ref=f24e3]:
+      - list [ref=f24e6]:
+        - listitem [ref=f24e7]:
+          - link "Home" [ref=f24e8] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=f24e9]:
+          - link "My page" [ref=f24e10] [cursor=pointer]:
+            - /url: /my/page
+        - listitem [ref=f24e11]:
+          - link "Projects" [ref=f24e12] [cursor=pointer]:
+            - /url: /projects
+        - listitem [ref=f24e13]:
+          - link "Help" [ref=f24e14] [cursor=pointer]:
+            - /url: https://www.redmine.org/guide
+      - link [ref=f24e17] [cursor=pointer]:
+        - /url: "#"
+        - img [ref=f24e18]: AK
+    - generic [ref=f24e19]:
+      - generic [ref=f24e20]:
+        - generic [ref=f24e21]:
+          - generic [ref=f24e22]:
+            - link "Search" [ref=f24e23] [cursor=pointer]:
+              - /url: /projects/calsoft-v3/search
+            - text: ":"
+          - textbox "Search:" [ref=f24e24]
+        - generic [ref=f24e25]:
+          - generic [ref=f24e26] [cursor=pointer]: Calsoft-v3
+          - text: ✓ ✓
+      - heading "Calsoft-v3" [level=1] [ref=f24e27]
+      - list [ref=f24e30]:
+        - listitem [ref=f24e31]:
+          - link "+" [ref=f24e32] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=f24e33]:
+          - link "Overview" [ref=f24e34] [cursor=pointer]:
+            - /url: /projects/calsoft-v3
+        - listitem [ref=f24e35]:
+          - link "Activity" [ref=f24e36] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/activity
+        - listitem [ref=f24e37]:
+          - link "Issues" [ref=f24e38] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/issues
+        - listitem [ref=f24e39]:
+          - link "Spent time" [ref=f24e40] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/time_entries
+        - listitem [ref=f24e41]:
+          - link "Gantt" [ref=f24e42] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/issues/gantt
+        - listitem [ref=f24e43]:
+          - link "Calendar" [ref=f24e44] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/issues/calendar
+        - listitem [ref=f24e45]:
+          - link "News" [ref=f24e46] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/news
+        - listitem [ref=f24e47]:
+          - link "Documents" [ref=f24e48] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/documents
+        - listitem [ref=f24e49]:
+          - link "Wiki" [ref=f24e50] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/wiki
+        - listitem [ref=f24e51]:
+          - link "Files" [ref=f24e52] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/files
+        - listitem [ref=f24e53]:
+          - link "Settings" [ref=f24e54] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/settings
+    - generic [ref=f24e56]:
+      - 'heading "Bug #8034" [level=2] [ref=f24e57]'
+      - generic [ref=f24e58]:
+        - generic [ref=f24e59]:
+          - group "Change properties" [ref=f24e60]:
+            - generic [ref=f24e62]:
+              - paragraph [ref=f24e63]:
+                - generic [ref=f24e64]: Project *
+                - combobox "Project *" [ref=f24e65]:
+                  - option "Quality Assurance (QA) team"
+                  - option "Calsoft-siru"
+                  - option "Calsoft-v3" [selected]
+                  - option "Flowzo-new Admin"
+                  - option "QA - Testing"
+              - paragraph [ref=f24e66]:
+                - generic [ref=f24e67]: Tracker *
+                - combobox "Tracker *" [ref=f24e68]:
+                  - option "Bug" [selected]
+                  - option "Feature"
+                  - option "Support"
+                  - option "Task"
+                  - option "Dev-completed"
+              - paragraph [ref=f24e69]:
+                - generic [ref=f24e70]: Subject *
+                - textbox "Subject *" [ref=f24e71]: WhatsApp Contact – duplicate mobile accepted (WA_CONTACT_027)
+              - paragraph [ref=f24e72]:
+                - generic [ref=f24e73]: Description
+                - generic [ref=f24e221]:
+                  - list [ref=f24e223]:
+                    - listitem [ref=f24e224]:
+                      - link "Edit" [ref=f24e225] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem [ref=f24e226]:
+                      - link "Preview" [ref=f24e227] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem [ref=f24e228]:
+                      - generic [ref=f24e229]:
+                        - button "Strong (Ctrl+B)" [ref=f24e230] [cursor=pointer]
+                        - button "Italic (Ctrl+I)" [ref=f24e231] [cursor=pointer]
+                        - button "Underline (Ctrl+U)" [ref=f24e232] [cursor=pointer]
+                        - button "Deleted" [ref=f24e233] [cursor=pointer]
+                        - button "Inline Code" [ref=f24e234] [cursor=pointer]
+                        - button "Heading 1" [ref=f24e235] [cursor=pointer]
+                        - button "Heading 2" [ref=f24e236] [cursor=pointer]
+                        - button "Heading 3" [ref=f24e237] [cursor=pointer]
+                        - button "Unordered list" [ref=f24e238] [cursor=pointer]
+                        - button "Ordered list" [ref=f24e239] [cursor=pointer]
+                        - button "Task list" [ref=f24e240] [cursor=pointer]
+                        - button "Quote" [ref=f24e241] [cursor=pointer]
+                        - button "Remove Quote" [ref=f24e242] [cursor=pointer]
+                        - button "Table" [ref=f24e243] [cursor=pointer]
+                        - button "pre" [ref=f24e244] [cursor=pointer]
+                        - button "Highlighted code" [ref=f24e245] [cursor=pointer]
+                        - button "Link to a Wiki page" [ref=f24e246] [cursor=pointer]
+                        - button "Image" [ref=f24e247] [cursor=pointer]
+                        - button "Help" [ref=f24e248] [cursor=pointer]
+                  - textbox "Description" [ref=f24e250]: "Short Description The contact form provides no duplicate-number warning when a contact is submitted with a mobile number that already exists. Steps to Reproduce 1. Log in to dev.flowzo.ai as the WhatsApp admin test account. 2. Open WhatsApp Contact and create a contact with a unique mobile number. 3. Open Add Contact again and submit the same mobile number. Actual Result The form remains open, but no visible message matching a duplicate/already-exists warning appears. Reproduced by WA_CONTACT_027 in the Chromium run. Expected Result The duplicate contact should be rejected and the user should see a clear message explaining that the mobile number already exists. Page URL https://dev.flowzo.ai/whatsAppContact Username whatsappadmin@gmail.com Test Case ID WA_CONTACT_027 Run: Chromium, 2026-12-09. Password intentionally omitted."
+              - generic [ref=f24e79]:
+                - generic [ref=f24e80]:
+                  - paragraph [ref=f24e81]:
+                    - generic [ref=f24e82]: Status *
+                    - combobox "Status *" [ref=f24e83]:
+                      - option "New" [selected]
+                      - option "In Progress"
+                      - option "Resolved"
+                      - option "Re-open"
+                      - option "Closed"
+                  - paragraph [ref=f24e84]:
+                    - generic [ref=f24e85]: Priority *
+                    - combobox "Priority *" [ref=f24e86]:
+                      - option "Low"
+                      - option "Normal" [selected]
+                      - option "High"
+                      - option "Urgent"
+                      - option "Immediate"
+                  - paragraph [ref=f24e87]:
+                    - generic [ref=f24e88]: Assignee
+                    - combobox "Assignee" [ref=f24e89]:
+                      - option
+                      - option "<< me >>"
+                      - option "ajithkumar K"
+                      - option "ajithkumar K"
+                      - option "ashokbalaji B"
+                      - option "Baladurga Baladurga"
+                      - option "balaji E" [selected]
+                      - option "balamurugan V"
+                      - option "deepakraj P"
+                      - option "dharani dharani"
+                      - option "Dharanidharan Dharanidharan"
+                      - option "guruprasanth S"
+                      - option "iyswaryalakshmi K"
+                      - option "kareshma V"
+                      - option "kiswar kiswar"
+                      - option "latchaya V"
+                      - option "MD Farooq"
+                      - option "nandhini v"
+                      - option "nelson m"
+                      - option "parkavan p"
+                      - option "Prabhu B"
+                      - option "prathap S"
+                      - option "Praveen V"
+                      - option "Pravin S"
+                      - option "priya m"
+                      - option "reeta reeta"
+                      - option "santhosh DT"
+                      - option "satheesh r"
+                      - option "siva siva"
+                      - option "yeshwanth V"
+                    - link "Assign to me" [ref=f24e90] [cursor=pointer]:
+                      - /url: "#"
+                - generic [ref=f24e91]:
+                  - paragraph [ref=f24e92]:
+                    - generic [ref=f24e93]: Parent task
+                    - textbox "Parent task" [ref=f24e94]
+                  - paragraph [ref=f24e95]:
+                    - generic [ref=f24e96]: Start date
+                    - textbox "Start date" [ref=f24e97]
+                  - paragraph [ref=f24e98]:
+                    - generic [ref=f24e99]: Due date
+                    - textbox "Due date" [ref=f24e100]
+                  - paragraph [ref=f24e101]:
+                    - generic [ref=f24e102]: Estimated time
+                    - textbox "Estimated time" [ref=f24e103]:
+                      - /placeholder: h:mm
+                    - text: Hours
+                  - paragraph [ref=f24e104]:
+                    - generic [ref=f24e105]: "% Done"
+                    - combobox "% Done" [ref=f24e106]:
+                      - option "0 %" [selected]
+                      - option "10 %"
+                      - option "20 %"
+                      - option "30 %"
+                      - option "40 %"
+                      - option "50 %"
+                      - option "60 %"
+                      - option "70 %"
+                      - option "80 %"
+                      - option "90 %"
+                      - option "100 %"
+          - group "Log time" [ref=f24e107]:
+            - generic [ref=f24e109]:
+              - paragraph [ref=f24e111]:
+                - generic [ref=f24e112]: Spent time
+                - textbox "Spent time" [ref=f24e113]:
+                  - /placeholder: h:mm
+                - text: Hours
+              - paragraph [ref=f24e115]:
+                - generic [ref=f24e116]: Activity
+                - combobox "Activity" [ref=f24e117]:
+                  - option "--- Please select ---" [selected]
+                  - option "Design"
+                  - option "Development"
+            - paragraph [ref=f24e118]:
+              - generic [ref=f24e119]: Comment
+              - textbox "Comment" [ref=f24e120]
+          - group "Notes" [ref=f24e121]:
+            - generic [ref=f24e123]:
+              - list [ref=f24e125]:
+                - listitem [ref=f24e126]:
+                  - link "Edit" [ref=f24e127] [cursor=pointer]:
+                    - /url: "#"
+                - listitem [ref=f24e128]:
+                  - link "Preview" [ref=f24e129] [cursor=pointer]:
+                    - /url: "#"
+                - listitem [ref=f24e130]:
+                  - generic [ref=f24e131]:
+                    - button "Strong (Ctrl+B)" [ref=f24e132] [cursor=pointer]
+                    - button "Italic (Ctrl+I)" [ref=f24e133] [cursor=pointer]
+                    - button "Underline (Ctrl+U)" [ref=f24e134] [cursor=pointer]
+                    - button "Deleted" [ref=f24e135] [cursor=pointer]
+                    - button "Inline Code" [ref=f24e136] [cursor=pointer]
+                    - button "Heading 1" [ref=f24e137] [cursor=pointer]
+                    - button "Heading 2" [ref=f24e138] [cursor=pointer]
+                    - button "Heading 3" [ref=f24e139] [cursor=pointer]
+                    - button "Unordered list" [ref=f24e140] [cursor=pointer]
+                    - button "Ordered list" [ref=f24e141] [cursor=pointer]
+                    - button "Task list" [ref=f24e142] [cursor=pointer]
+                    - button "Quote" [ref=f24e143] [cursor=pointer]
+                    - button "Remove Quote" [ref=f24e144] [cursor=pointer]
+                    - button "Table" [ref=f24e145] [cursor=pointer]
+                    - button "pre" [ref=f24e146] [cursor=pointer]
+                    - button "Highlighted code" [ref=f24e147] [cursor=pointer]
+                    - button "Link to a Wiki page" [ref=f24e148] [cursor=pointer]
+                    - button "Image" [ref=f24e149] [cursor=pointer]
+                    - button "Help" [ref=f24e150] [cursor=pointer]
+              - textbox [ref=f24e152]
+            - checkbox "Private notes" [ref=f24e153]
+            - text: Private notes
+          - group "Files" [ref=f24e154]:
+            - link "Edit attached files" [ref=f24e157] [cursor=pointer]:
+              - /url: "#"
+            - generic [ref=f24e212]:
+              - generic [ref=f24e213]:
+                - textbox [disabled] [ref=f24e216]: test-finished-1.png
+                - generic [ref=f24e217]:
+                  - checkbox "Delete" [checked] [ref=f24e218]
+                  - text: Delete
+              - separator [ref=f24e219]
+            - generic [ref=f24e160]:
+              - button "Choose File" [ref=f24e161]
+              - text: "(Maximum size: 5 MB)"
+        - button "Submit" [ref=f24e162] [cursor=pointer]
+        - link "Cancel" [ref=f24e163] [cursor=pointer]:
+          - /url: /issues/8034
+    - generic [ref=f24e164]:
+      - text: Powered by
+      - link "Redmine" [ref=f24e165] [cursor=pointer]:
+        - /url: https://www.redmine.org/
+      - text: © 2006-2026 Jean-Philippe Lang
+  - log [ref=f24e166]
+  - log [ref=f24e167]
+  - log [ref=f24e168]
+  - log [ref=f24e169]
+  - log [ref=f24e170]
+  - log [ref=f24e171]
+  - log [ref=f24e172]
+  - log [ref=f24e173]
+  - log [ref=f24e174]
+  - log [ref=f24e175]
+  - log [ref=f24e176]
+  - log [ref=f24e177]
+  - log [ref=f24e178]
+  - log [ref=f24e179]
+  - log [ref=f24e180]
+  - log [ref=f24e181]
+  - log [ref=f24e182]
+  - log [ref=f24e183]
+  - log [ref=f24e184]
+  - log [ref=f24e185]
+  - log [ref=f24e186]
+  - log [ref=f24e187]
+  - log [ref=f24e188]
+  - log [ref=f24e189]
+  - log [ref=f24e190]
+  - log [ref=f24e191]
+  - log [ref=f24e192]
+  - log [ref=f24e193]
+  - log [ref=f24e194]
+  - log [ref=f24e195]
+  - log [ref=f24e196]
+  - log [ref=f24e197]
+  - log [ref=f24e198]
+  - log [ref=f24e199]
+  - log [ref=f24e200]
+  - log [ref=f24e201]
+  - log [ref=f24e202]
+  - log [ref=f24e203]
+  - log [ref=f24e204]
+  - log [ref=f24e205]
+  - log [ref=f24e206]
+  - log [ref=f24e207]
+  - log [ref=f24e208]
+  - log [ref=f24e209]
+  - log [ref=f24e210]
+  - status [ref=f24e211]

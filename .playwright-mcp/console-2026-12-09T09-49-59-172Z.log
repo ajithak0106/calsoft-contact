@@ -1,0 +1,6 @@
+[    2911ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://dev.flowzo.ai/polyfills.e3943e6fd4ca48d9.js:1
+[    6607ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-core-1.0-SNAPSHOT/api/auth/workspaces:1
+[    6779ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-core-1.0-SNAPSHOT/api/auth/workspace/current:1
+[    8112ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[   23190ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[   38031ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1

@@ -1,0 +1,374 @@
+- generic [active] [ref=f5e1]:
+  - generic [ref=f5e2]:
+    - navigation [ref=f5e3]:
+      - list [ref=f5e6]:
+        - listitem [ref=f5e7]:
+          - link "Home" [ref=f5e8] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=f5e9]:
+          - link "My page" [ref=f5e10] [cursor=pointer]:
+            - /url: /my/page
+        - listitem [ref=f5e11]:
+          - link "Projects" [ref=f5e12] [cursor=pointer]:
+            - /url: /projects
+        - listitem [ref=f5e13]:
+          - link "Help" [ref=f5e14] [cursor=pointer]:
+            - /url: https://www.redmine.org/guide
+      - link [ref=f5e17] [cursor=pointer]:
+        - /url: "#"
+        - img [ref=f5e18]: AK
+    - generic [ref=f5e19]:
+      - generic [ref=f5e20]:
+        - generic [ref=f5e21]:
+          - generic [ref=f5e22]:
+            - link "Search" [ref=f5e23] [cursor=pointer]:
+              - /url: /projects/calsoft-v3/search
+            - text: ":"
+          - textbox "Search:" [ref=f5e24]
+        - generic [ref=f5e25]:
+          - generic [ref=f5e26] [cursor=pointer]: Calsoft-v3
+          - text: ✓ ✓
+      - heading "Calsoft-v3" [level=1] [ref=f5e27]
+      - list [ref=f5e30]:
+        - listitem [ref=f5e31]:
+          - link "+" [ref=f5e32] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=f5e33]:
+          - link "Overview" [ref=f5e34] [cursor=pointer]:
+            - /url: /projects/calsoft-v3
+        - listitem [ref=f5e35]:
+          - link "Activity" [ref=f5e36] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/activity
+        - listitem [ref=f5e37]:
+          - link "Issues" [ref=f5e38] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/issues
+        - listitem [ref=f5e39]:
+          - link "Spent time" [ref=f5e40] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/time_entries
+        - listitem [ref=f5e41]:
+          - link "Gantt" [ref=f5e42] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/issues/gantt
+        - listitem [ref=f5e43]:
+          - link "Calendar" [ref=f5e44] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/issues/calendar
+        - listitem [ref=f5e45]:
+          - link "News" [ref=f5e46] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/news
+        - listitem [ref=f5e47]:
+          - link "Documents" [ref=f5e48] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/documents
+        - listitem [ref=f5e49]:
+          - link "Wiki" [ref=f5e50] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/wiki
+        - listitem [ref=f5e51]:
+          - link "Files" [ref=f5e52] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/files
+        - listitem [ref=f5e53]:
+          - link "Settings" [ref=f5e54] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/settings
+    - generic [ref=f5e55]:
+      - generic [ref=f5e56]:
+        - link [ref=f5e58] [cursor=pointer]:
+          - /url: "#"
+        - generic [ref=f5e61]:
+          - heading "Custom queries" [level=3] [ref=f5e62]
+          - list [ref=f5e63]:
+            - listitem [ref=f5e64]:
+              - link "Issues assigned to me" [ref=f5e65] [cursor=pointer]:
+                - /url: /projects/calsoft-v3/issues?query_id=1
+            - listitem [ref=f5e66]:
+              - link "Reported issues" [ref=f5e67] [cursor=pointer]:
+                - /url: /projects/calsoft-v3/issues?query_id=2
+            - listitem [ref=f5e68]:
+              - link "Updated issues" [ref=f5e69] [cursor=pointer]:
+                - /url: /projects/calsoft-v3/issues?query_id=3
+            - listitem [ref=f5e70]:
+              - link "Watched issues" [ref=f5e71] [cursor=pointer]:
+                - /url: /projects/calsoft-v3/issues?query_id=4
+      - generic [ref=f5e72]:
+        - generic [ref=f5e73]:
+          - link "Edit" [ref=f5e74] [cursor=pointer]:
+            - /url: /issues/8034/edit
+          - link "Log time" [ref=f5e78] [cursor=pointer]:
+            - /url: /issues/8034/time_entries/new
+          - link "Watch" [ref=f5e82] [cursor=pointer]:
+            - /url: /watchers/watch?object_id=8034&object_type=issue
+          - generic "Actions" [ref=f5e88] [cursor=pointer]
+        - 'heading "Bug #8034" [level=2] [ref=f5e91]'
+        - text: open
+        - generic [ref=f5e92]:
+          - generic:
+            - 'img "Author: ajithkumar K" [ref=f5e93]': AK
+            - 'img "Assignee: balaji E" [ref=f5e94]': BE
+          - heading "WhatsApp Contact – duplicate mobile accepted (WA_CONTACT_027)" [level=3] [ref=f5e98]
+          - link [ref=f5e101] [cursor=pointer]:
+            - /url: /reactions?object_id=8034&object_type=Issue
+          - paragraph [ref=f5e104]:
+            - text: Added by
+            - link "ajithkumar K" [ref=f5e105] [cursor=pointer]:
+              - /url: /users/13
+            - link "1 day" [ref=f5e106] [cursor=pointer]:
+              - /url: /projects/calsoft-v3/activity?from=2026-12-09
+            - text: ago. Updated
+            - link "1 day" [ref=f5e107] [cursor=pointer]:
+              - /url: /projects/calsoft-v3/activity?from=2026-12-09
+            - text: ago.
+          - generic [ref=f5e109]:
+            - generic [ref=f5e110]:
+              - generic [ref=f5e111]:
+                - generic [ref=f5e112]: "Status:"
+                - generic [ref=f5e113]: Resolved
+              - generic [ref=f5e114]:
+                - generic [ref=f5e115]: "Priority:"
+                - generic [ref=f5e116]: Normal
+              - generic [ref=f5e117]:
+                - generic [ref=f5e118]: "Assignee:"
+                - link "balaji E" [ref=f5e120] [cursor=pointer]:
+                  - /url: /users/8
+            - generic [ref=f5e121]:
+              - generic [ref=f5e122]: "Start date:"
+              - generic [ref=f5e124]: "Due date:"
+              - generic [ref=f5e126]:
+                - generic [ref=f5e127]: "% Done:"
+                - generic [ref=f5e128]:
+                  - table [ref=f5e129]:
+                    - rowgroup [ref=f5e130]:
+                      - row [ref=f5e131]:
+                        - cell [ref=f5e132]
+                  - paragraph [ref=f5e133]: 0%
+              - generic [ref=f5e134]: "Estimated time:"
+          - separator [ref=f5e136]
+          - generic [ref=f5e137]:
+            - link "Quote" [ref=f5e139] [cursor=pointer]:
+              - /url: "#"
+            - paragraph [ref=f5e143]:
+              - strong [ref=f5e144]: Description
+            - generic [ref=f5e145]:
+              - paragraph [ref=f5e146]: Short Description The contact form accepts a second contact with the same mobile number and gives no duplicate warning.
+              - paragraph [ref=f5e147]: Steps to Reproduce
+              - list [ref=f5e148]:
+                - listitem [ref=f5e149]: Log in to dev.flowzo.ai as the WhatsApp admin test account.
+                - listitem [ref=f5e150]: Open WhatsApp Contact > Add Contact.
+                - listitem [ref=f5e151]: Set Country to India and submit a new mobile number.
+                - listitem [ref=f5e152]: Open Add Contact again, set Country to India, and submit the same mobile number.
+              - paragraph [ref=f5e153]: Actual Result The second submission is accepted. The contacts list shows two rows with the same WhatsApp phone number (reproduced with 917980136425). No duplicate warning is shown. Reproduced manually and by WA_CONTACT_027.
+              - paragraph [ref=f5e154]: Expected Result The duplicate contact should be rejected and the user should see a clear message explaining that the mobile number already exists.
+              - paragraph [ref=f5e155]:
+                - text: Page URL
+                - link "https://dev.flowzo.ai/whatsAppContact" [ref=f5e156] [cursor=pointer]:
+                  - /url: https://dev.flowzo.ai/whatsAppContact
+              - paragraph [ref=f5e157]:
+                - text: Username
+                - link "whatsappadmin@gmail.com" [ref=f5e158] [cursor=pointer]:
+                  - /url: mailto:whatsappadmin@gmail.com
+              - paragraph [ref=f5e159]: Test Case ID WA_CONTACT_027
+              - paragraph [ref=f5e160]: "Run: Chromium, 2026-12-09."
+          - separator [ref=f5e161]
+          - paragraph [ref=f5e162]:
+            - strong [ref=f5e163]: Files
+          - generic [ref=f5e164]:
+            - link "Edit attached files" [ref=f5e166] [cursor=pointer]:
+              - /url: /attachments/issues/8034/edit
+            - table [ref=f5e169]:
+              - rowgroup [ref=f5e170]:
+                - row [ref=f5e171]:
+                  - cell [ref=f5e172]:
+                    - link "wa-contact-027-duplicate-rows.png" [ref=f5e173] [cursor=pointer]:
+                      - /url: /attachments/10188
+                    - text: (86.4 KB)
+                    - link "Download" [ref=f5e177] [cursor=pointer]:
+                      - /url: /attachments/download/10188/wa-contact-027-duplicate-rows.png
+                  - cell [ref=f5e180]
+                  - cell "ajithkumar K, 12/09/2026 03:19 PM" [ref=f5e181]
+                  - cell [ref=f5e182]:
+                    - link "Delete" [ref=f5e183] [cursor=pointer]:
+                      - /url: /attachments/10188
+          - separator [ref=f5e186]
+          - generic [ref=f5e187]:
+            - link "Add" [ref=f5e189] [cursor=pointer]:
+              - /url: /projects/calsoft-v3/issues/new?back_url=%2Fissues%2F8034&issue%5Bparent_issue_id%5D=8034&issue%5Btracker_id%5D=1
+            - paragraph [ref=f5e193]:
+              - strong [ref=f5e194]: Subtasks
+          - separator [ref=f5e195]
+          - generic [ref=f5e196]:
+            - link "Add" [ref=f5e198] [cursor=pointer]:
+              - /url: "#"
+            - paragraph [ref=f5e202]:
+              - strong [ref=f5e203]: Related issues
+        - generic [ref=f5e204]:
+          - list [ref=f5e206]:
+            - listitem [ref=f5e207]:
+              - link "History" [ref=f5e208] [cursor=pointer]:
+                - /url: /issues/8034?tab=history
+            - listitem [ref=f5e209]:
+              - link "Property changes" [ref=f5e210] [cursor=pointer]:
+                - /url: /issues/8034?tab=properties
+          - generic [ref=f5e211]:
+            - generic [ref=f5e213]:
+              - heading [level=4] [ref=f5e214]:
+                - generic [ref=f5e215]:
+                  - img [ref=f5e216]: AK
+                  - text: Updated by
+                  - link "ajithkumar K" [ref=f5e217] [cursor=pointer]:
+                    - /url: /users/13
+                  - link "1 day" [ref=f5e218] [cursor=pointer]:
+                    - /url: /projects/calsoft-v3/activity?from=2026-12-09
+                  - text: ago
+                - generic [ref=f5e219]:
+                  - generic [ref=f5e220]:
+                    - link [ref=f5e222] [cursor=pointer]:
+                      - /url: /reactions?object_id=11466&object_type=Journal
+                    - generic "Actions" [ref=f5e227] [cursor=pointer]
+                  - link "#1" [ref=f5e230] [cursor=pointer]:
+                    - /url: "#note-1"
+              - list [ref=f5e232]:
+                - listitem [ref=f5e233]:
+                  - strong [ref=f5e234]: File
+                  - text: test-finished-1.png added
+            - generic [ref=f5e236]:
+              - heading [level=4] [ref=f5e237]:
+                - generic [ref=f5e238]:
+                  - img [ref=f5e239]: AK
+                  - text: Updated by
+                  - link "ajithkumar K" [ref=f5e240] [cursor=pointer]:
+                    - /url: /users/13
+                  - link "1 day" [ref=f5e241] [cursor=pointer]:
+                    - /url: /projects/calsoft-v3/activity?from=2026-12-09
+                  - text: ago
+                - generic [ref=f5e242]:
+                  - generic [ref=f5e243]:
+                    - link [ref=f5e245] [cursor=pointer]:
+                      - /url: /reactions?object_id=11473&object_type=Journal
+                    - generic "Actions" [ref=f5e250] [cursor=pointer]
+                  - link "#2" [ref=f5e253] [cursor=pointer]:
+                    - /url: "#note-2"
+              - list [ref=f5e255]:
+                - listitem [ref=f5e256]:
+                  - strong [ref=f5e257]: File
+                  - link "wa-contact-027-duplicate-rows.png" [ref=f5e258] [cursor=pointer]:
+                    - /url: /attachments/10188
+                  - link "Download" [ref=f5e259] [cursor=pointer]:
+                    - /url: /attachments/download/10188/wa-contact-027-duplicate-rows.png
+                  - text: added
+                - listitem [ref=f5e262]:
+                  - strong [ref=f5e263]: File
+                  - text: deleted (
+                  - deletion [ref=f5e264]: test-finished-1.png
+                  - text: )
+                - listitem [ref=f5e265]:
+                  - strong [ref=f5e266]: Subject
+                  - text: changed from WhatsApp Contact – duplicate mobile has no warning (WA_CONTACT_027) to WhatsApp Contact – duplicate mobile accepted (WA_CONTACT_027)
+                - listitem [ref=f5e267]:
+                  - strong [ref=f5e268]: Description
+                  - text: updated (
+                  - link "diff" [ref=f5e269] [cursor=pointer]:
+                    - /url: /journals/11473/diff?detail_id=15427
+                  - text: )
+            - generic [ref=f5e271]:
+              - heading [level=4] [ref=f5e272]:
+                - generic [ref=f5e273]:
+                  - img [ref=f5e274]: BE
+                  - text: Updated by
+                  - link "balaji E" [ref=f5e275] [cursor=pointer]:
+                    - /url: /users/8
+                  - link "1 day" [ref=f5e276] [cursor=pointer]:
+                    - /url: /projects/calsoft-v3/activity?from=2026-12-09
+                  - text: ago
+                - generic [ref=f5e277]:
+                  - generic [ref=f5e278]:
+                    - link [ref=f5e280] [cursor=pointer]:
+                      - /url: /reactions?object_id=11501&object_type=Journal
+                    - generic "Actions" [ref=f5e285] [cursor=pointer]
+                  - link "#3" [ref=f5e288] [cursor=pointer]:
+                    - /url: "#note-3"
+              - list [ref=f5e290]:
+                - listitem [ref=f5e291]:
+                  - strong [ref=f5e292]: Status
+                  - text: changed from New to Resolved
+        - generic [ref=f5e293]:
+          - link "Edit" [ref=f5e294] [cursor=pointer]:
+            - /url: /issues/8034/edit
+          - link "Log time" [ref=f5e298] [cursor=pointer]:
+            - /url: /issues/8034/time_entries/new
+          - link "Watch" [ref=f5e302] [cursor=pointer]:
+            - /url: /watchers/watch?object_id=8034&object_type=issue
+          - generic "Actions" [ref=f5e308] [cursor=pointer]
+        - text: pre pre
+        - paragraph [ref=f5e311]:
+          - text: "Also available in:"
+          - link "PDF" [ref=f5e313] [cursor=pointer]:
+            - /url: /issues/8034.pdf
+          - generic [ref=f5e314]:
+            - text: "|"
+            - link "Atom" [ref=f5e315] [cursor=pointer]:
+              - /url: /issues/8034.atom?key=4f95059c5b96cc271ee3d3e3f7958989041ee72a
+    - generic [ref=f5e316]:
+      - text: Powered by
+      - link "Redmine" [ref=f5e317] [cursor=pointer]:
+        - /url: https://www.redmine.org/
+      - text: © 2006-2026 Jean-Philippe Lang
+  - log [ref=f5e318]
+  - log [ref=f5e319]
+  - log [ref=f5e320]
+  - log [ref=f5e321]
+  - log [ref=f5e322]
+  - log [ref=f5e323]
+  - log [ref=f5e324]
+  - log [ref=f5e325]
+  - log [ref=f5e326]
+  - log [ref=f5e327]
+  - log [ref=f5e328]
+  - log [ref=f5e329]
+  - log [ref=f5e330]
+  - log [ref=f5e331]
+  - log [ref=f5e332]
+  - log [ref=f5e333]
+  - log [ref=f5e334]
+  - log [ref=f5e335]
+  - log [ref=f5e336]
+  - log [ref=f5e337]
+  - log [ref=f5e338]
+  - log [ref=f5e339]
+  - log [ref=f5e340]
+  - log [ref=f5e341]
+  - log [ref=f5e342]
+  - log [ref=f5e343]
+  - log [ref=f5e344]
+  - log [ref=f5e345]
+  - log [ref=f5e346]
+  - log [ref=f5e347]
+  - log [ref=f5e348]
+  - log [ref=f5e349]
+  - log [ref=f5e350]
+  - log [ref=f5e351]
+  - log [ref=f5e352]
+  - log [ref=f5e353]
+  - log [ref=f5e354]
+  - log [ref=f5e355]
+  - log [ref=f5e356]
+  - log [ref=f5e357]
+  - log [ref=f5e358]
+  - log [ref=f5e359]
+  - log [ref=f5e360]
+  - log [ref=f5e361]
+  - log [ref=f5e362]
+  - log [ref=f5e363]
+  - log [ref=f5e364]
+  - log [ref=f5e365]
+  - log [ref=f5e366]
+  - log [ref=f5e367]
+  - log [ref=f5e368]
+  - log [ref=f5e369]
+  - log [ref=f5e370]
+  - log [ref=f5e371]
+  - log [ref=f5e372]
+  - log [ref=f5e373]
+  - log [ref=f5e374]
+  - log [ref=f5e375]
+  - log [ref=f5e376]
+  - log [ref=f5e377]
+  - log [ref=f5e378]
+  - log [ref=f5e379]
+  - log [ref=f5e380]
+  - status [ref=f5e381]
+  - status [ref=f5e382]

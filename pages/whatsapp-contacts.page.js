@@ -43,7 +43,11 @@ export class WhatsAppContactsPage {
     if (mobile) await this.mobileInput.fill(mobile);
     if (language) await this.selectOption(this.languageSelect, language);
     if (email) await this.emailInput.fill(email);
-    if (group) await this.selectOption(this.contactGroupSelect, group);
+    if (group) {
+      await this.selectOption(this.contactGroupSelect, group);
+      await this.page.keyboard.press('Escape');
+      await expect(this.page.locator('.cdk-overlay-backdrop-showing')).toHaveCount(0);
+    }
   }
 
   async saveContact() {

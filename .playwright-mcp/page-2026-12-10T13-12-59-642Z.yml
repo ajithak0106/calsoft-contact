@@ -1,0 +1,391 @@
+- generic [active] [ref=f10e1]:
+  - generic [ref=f10e2]:
+    - navigation [ref=f10e3]:
+      - list [ref=f10e6]:
+        - listitem [ref=f10e7]:
+          - link "Home" [ref=f10e8] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=f10e9]:
+          - link "My page" [ref=f10e10] [cursor=pointer]:
+            - /url: /my/page
+        - listitem [ref=f10e11]:
+          - link "Projects" [ref=f10e12] [cursor=pointer]:
+            - /url: /projects
+        - listitem [ref=f10e13]:
+          - link "Help" [ref=f10e14] [cursor=pointer]:
+            - /url: https://www.redmine.org/guide
+      - link [ref=f10e17] [cursor=pointer]:
+        - /url: "#"
+        - img [ref=f10e18]: AK
+    - generic [ref=f10e19]:
+      - generic [ref=f10e20]:
+        - generic [ref=f10e21]:
+          - generic [ref=f10e22]:
+            - link "Search" [ref=f10e23] [cursor=pointer]:
+              - /url: /projects/calsoft-v3/search
+            - text: ":"
+          - textbox "Search:" [ref=f10e24]
+        - generic [ref=f10e25]:
+          - generic [ref=f10e26] [cursor=pointer]: Calsoft-v3
+          - text: ✓ ✓
+      - heading "Calsoft-v3" [level=1] [ref=f10e27]
+      - list [ref=f10e30]:
+        - listitem [ref=f10e31]:
+          - link "+" [ref=f10e32] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=f10e33]:
+          - link "Overview" [ref=f10e34] [cursor=pointer]:
+            - /url: /projects/calsoft-v3
+        - listitem [ref=f10e35]:
+          - link "Activity" [ref=f10e36] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/activity
+        - listitem [ref=f10e37]:
+          - link "Issues" [ref=f10e38] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/issues
+        - listitem [ref=f10e39]:
+          - link "Spent time" [ref=f10e40] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/time_entries
+        - listitem [ref=f10e41]:
+          - link "Gantt" [ref=f10e42] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/issues/gantt
+        - listitem [ref=f10e43]:
+          - link "Calendar" [ref=f10e44] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/issues/calendar
+        - listitem [ref=f10e45]:
+          - link "News" [ref=f10e46] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/news
+        - listitem [ref=f10e47]:
+          - link "Documents" [ref=f10e48] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/documents
+        - listitem [ref=f10e49]:
+          - link "Wiki" [ref=f10e50] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/wiki
+        - listitem [ref=f10e51]:
+          - link "Files" [ref=f10e52] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/files
+        - listitem [ref=f10e53]:
+          - link "Settings" [ref=f10e54] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/settings
+    - generic [ref=f10e55]:
+      - generic [ref=f10e56]:
+        - link [ref=f10e58] [cursor=pointer]:
+          - /url: "#"
+        - generic [ref=f10e61]:
+          - heading "Custom queries" [level=3] [ref=f10e62]
+          - list [ref=f10e63]:
+            - listitem [ref=f10e64]:
+              - link "Issues assigned to me" [ref=f10e65] [cursor=pointer]:
+                - /url: /projects/calsoft-v3/issues?query_id=1
+            - listitem [ref=f10e66]:
+              - link "Reported issues" [ref=f10e67] [cursor=pointer]:
+                - /url: /projects/calsoft-v3/issues?query_id=2
+            - listitem [ref=f10e68]:
+              - link "Updated issues" [ref=f10e69] [cursor=pointer]:
+                - /url: /projects/calsoft-v3/issues?query_id=3
+            - listitem [ref=f10e70]:
+              - link "Watched issues" [ref=f10e71] [cursor=pointer]:
+                - /url: /projects/calsoft-v3/issues?query_id=4
+      - generic [ref=f10e72]:
+        - generic [ref=f10e73]: Successful update.
+        - generic [ref=f10e76]:
+          - link "Edit" [ref=f10e77] [cursor=pointer]:
+            - /url: /issues/8033/edit
+          - link "Log time" [ref=f10e81] [cursor=pointer]:
+            - /url: /issues/8033/time_entries/new
+          - link "Watch" [ref=f10e85] [cursor=pointer]:
+            - /url: /watchers/watch?object_id=8033&object_type=issue
+          - generic "Actions" [ref=f10e91] [cursor=pointer]
+        - 'heading "Bug #8033" [level=2] [ref=f10e94]'
+        - text: closed
+        - generic [ref=f10e95]:
+          - generic:
+            - 'img "Author: ajithkumar K" [ref=f10e96]': AK
+            - 'img "Assignee: balaji E" [ref=f10e97]': BE
+          - heading "WhatsApp Contact – invalid mobile inputs show no validation (WA_CONTACT_011, 012)" [level=3] [ref=f10e101]
+          - link [ref=f10e104] [cursor=pointer]:
+            - /url: /reactions?object_id=8033&object_type=Issue
+          - paragraph [ref=f10e107]:
+            - text: Added by
+            - link "ajithkumar K" [ref=f10e108] [cursor=pointer]:
+              - /url: /users/13
+            - link "1 day" [ref=f10e109] [cursor=pointer]:
+              - /url: /projects/calsoft-v3/activity?from=2026-12-09
+            - text: ago. Updated
+            - link "less than a minute" [ref=f10e110] [cursor=pointer]:
+              - /url: /projects/calsoft-v3/activity?from=2026-12-10
+            - text: ago.
+          - generic [ref=f10e112]:
+            - generic [ref=f10e113]:
+              - generic [ref=f10e114]:
+                - generic [ref=f10e115]: "Status:"
+                - generic [ref=f10e116]: Closed
+              - generic [ref=f10e117]:
+                - generic [ref=f10e118]: "Priority:"
+                - generic [ref=f10e119]: Normal
+              - generic [ref=f10e120]:
+                - generic [ref=f10e121]: "Assignee:"
+                - link "balaji E" [ref=f10e123] [cursor=pointer]:
+                  - /url: /users/8
+            - generic [ref=f10e124]:
+              - generic [ref=f10e125]: "Start date:"
+              - generic [ref=f10e127]: "Due date:"
+              - generic [ref=f10e129]:
+                - generic [ref=f10e130]: "% Done:"
+                - generic [ref=f10e131]:
+                  - table [ref=f10e132]:
+                    - rowgroup [ref=f10e133]:
+                      - row [ref=f10e134]:
+                        - cell [ref=f10e135]
+                  - paragraph [ref=f10e136]: 0%
+              - generic [ref=f10e137]: "Estimated time:"
+          - separator [ref=f10e139]
+          - generic [ref=f10e140]:
+            - link "Quote" [ref=f10e142] [cursor=pointer]:
+              - /url: "#"
+            - paragraph [ref=f10e146]:
+              - strong [ref=f10e147]: Description
+            - generic [ref=f10e148]:
+              - paragraph [ref=f10e149]: Short Description The contact form gives no visible validation feedback when a mobile number contains alphabetic or special characters.
+              - paragraph [ref=f10e150]: Steps to Reproduce
+              - list [ref=f10e151]:
+                - listitem [ref=f10e152]: Log in to dev.flowzo.ai as the WhatsApp admin test account.
+                - listitem [ref=f10e153]: Open WhatsApp Contact and click Add Contact.
+                - listitem [ref=f10e154]: Set Country to India.
+                - listitem [ref=f10e155]:
+                  - text: Enter
+                  - code [ref=f10e156]: abcdefghij
+                  - text: in Mobile Number and click Save. Repeat with
+                  - code [ref=f10e157]: "@#$%^&*()"
+                  - text: .
+              - paragraph [ref=f10e158]: Actual Result The form remains open, but no visible mobile validation message appears. Confirmed by WA_CONTACT_011 and WA_CONTACT_012 in the Chromium run.
+              - paragraph [ref=f10e159]: Expected Result Invalid mobile characters should be rejected or a clear validation message should appear, and the form should not proceed without valid input.
+              - paragraph [ref=f10e160]:
+                - text: Page URL
+                - link "https://dev.flowzo.ai/whatsAppContact" [ref=f10e161] [cursor=pointer]:
+                  - /url: https://dev.flowzo.ai/whatsAppContact
+              - paragraph [ref=f10e162]:
+                - text: Username
+                - link "whatsappadmin@gmail.com" [ref=f10e163] [cursor=pointer]:
+                  - /url: mailto:whatsappadmin@gmail.com
+              - paragraph [ref=f10e164]: Test Case IDs WA_CONTACT_011, WA_CONTACT_012
+              - paragraph [ref=f10e165]: "Run: Chromium, 2026-12-09. Password intentionally omitted."
+          - separator [ref=f10e166]
+          - paragraph [ref=f10e167]:
+            - strong [ref=f10e168]: Files
+          - generic [ref=f10e169]:
+            - generic [ref=f10e170]:
+              - link "Edit attached files" [ref=f10e171] [cursor=pointer]:
+                - /url: /attachments/issues/8033/edit
+              - link "Download all files" [ref=f10e174] [cursor=pointer]:
+                - /url: /attachments/issues/8033/download
+            - table [ref=f10e177]:
+              - rowgroup [ref=f10e178]:
+                - row [ref=f10e179]:
+                  - cell [ref=f10e180]:
+                    - link "test-failed-1.png" [ref=f10e181] [cursor=pointer]:
+                      - /url: /attachments/10181
+                    - text: (77.7 KB)
+                    - link "Download" [ref=f10e185] [cursor=pointer]:
+                      - /url: /attachments/download/10181/test-failed-1.png
+                  - cell [ref=f10e188]
+                  - cell "ajithkumar K, 12/09/2026 03:01 PM" [ref=f10e189]
+                  - cell [ref=f10e190]:
+                    - link "Delete" [ref=f10e191] [cursor=pointer]:
+                      - /url: /attachments/10181
+                - row [ref=f10e194]:
+                  - cell [ref=f10e195]:
+                    - link "test-finished-1.png" [ref=f10e196] [cursor=pointer]:
+                      - /url: /attachments/10182
+                    - text: (97.1 KB)
+                    - link "Download" [ref=f10e200] [cursor=pointer]:
+                      - /url: /attachments/download/10182/test-finished-1.png
+                  - cell [ref=f10e203]
+                  - cell "ajithkumar K, 12/09/2026 03:01 PM" [ref=f10e204]
+                  - cell [ref=f10e205]:
+                    - link "Delete" [ref=f10e206] [cursor=pointer]:
+                      - /url: /attachments/10182
+          - separator [ref=f10e209]
+          - generic [ref=f10e210]:
+            - link "Add" [ref=f10e212] [cursor=pointer]:
+              - /url: /projects/calsoft-v3/issues/new?back_url=%2Fissues%2F8033&issue%5Bparent_issue_id%5D=8033&issue%5Btracker_id%5D=1
+            - paragraph [ref=f10e216]:
+              - strong [ref=f10e217]: Subtasks
+          - separator [ref=f10e218]
+          - generic [ref=f10e219]:
+            - link "Add" [ref=f10e221] [cursor=pointer]:
+              - /url: "#"
+            - paragraph [ref=f10e225]:
+              - strong [ref=f10e226]: Related issues
+        - generic [ref=f10e227]:
+          - list [ref=f10e229]:
+            - listitem [ref=f10e230]:
+              - link "History" [ref=f10e231] [cursor=pointer]:
+                - /url: /issues/8033?tab=history
+            - listitem [ref=f10e232]:
+              - link "Property changes" [ref=f10e233] [cursor=pointer]:
+                - /url: /issues/8033?tab=properties
+          - generic [ref=f10e234]:
+            - generic [ref=f10e236]:
+              - heading [level=4] [ref=f10e237]:
+                - generic [ref=f10e238]:
+                  - img [ref=f10e239]: AK
+                  - text: Updated by
+                  - link "ajithkumar K" [ref=f10e240] [cursor=pointer]:
+                    - /url: /users/13
+                  - link "1 day" [ref=f10e241] [cursor=pointer]:
+                    - /url: /projects/calsoft-v3/activity?from=2026-12-09
+                  - text: ago
+                - generic [ref=f10e242]:
+                  - generic [ref=f10e243]:
+                    - link [ref=f10e245] [cursor=pointer]:
+                      - /url: /reactions?object_id=11465&object_type=Journal
+                    - generic "Actions" [ref=f10e250] [cursor=pointer]
+                  - link "#1" [ref=f10e253] [cursor=pointer]:
+                    - /url: "#note-1"
+              - list [ref=f10e255]:
+                - listitem [ref=f10e256]:
+                  - strong [ref=f10e257]: File
+                  - link "test-failed-1.png" [ref=f10e258] [cursor=pointer]:
+                    - /url: /attachments/10181
+                  - link "Download" [ref=f10e259] [cursor=pointer]:
+                    - /url: /attachments/download/10181/test-failed-1.png
+                  - text: added
+                - listitem [ref=f10e262]:
+                  - strong [ref=f10e263]: File
+                  - link "test-finished-1.png" [ref=f10e264] [cursor=pointer]:
+                    - /url: /attachments/10182
+                  - link "Download" [ref=f10e265] [cursor=pointer]:
+                    - /url: /attachments/download/10182/test-finished-1.png
+                  - text: added
+            - generic [ref=f10e269]:
+              - heading [level=4] [ref=f10e270]:
+                - generic [ref=f10e271]:
+                  - img [ref=f10e272]: BE
+                  - text: Updated by
+                  - link "balaji E" [ref=f10e273] [cursor=pointer]:
+                    - /url: /users/8
+                  - link "1 day" [ref=f10e274] [cursor=pointer]:
+                    - /url: /projects/calsoft-v3/activity?from=2026-12-09
+                  - text: ago
+                - generic [ref=f10e275]:
+                  - generic [ref=f10e276]:
+                    - link [ref=f10e278] [cursor=pointer]:
+                      - /url: /reactions?object_id=11502&object_type=Journal
+                    - generic "Actions" [ref=f10e283] [cursor=pointer]
+                  - link "#2" [ref=f10e286] [cursor=pointer]:
+                    - /url: "#note-2"
+              - list [ref=f10e288]:
+                - listitem [ref=f10e289]:
+                  - strong [ref=f10e290]: Status
+                  - text: changed from New to Resolved
+            - generic [ref=f10e292]:
+              - heading [level=4] [ref=f10e293]:
+                - generic [ref=f10e294]:
+                  - img [ref=f10e295]: AK
+                  - text: Updated by
+                  - link "ajithkumar K" [ref=f10e296] [cursor=pointer]:
+                    - /url: /users/13
+                  - link "less than a minute" [ref=f10e297] [cursor=pointer]:
+                    - /url: /projects/calsoft-v3/activity?from=2026-12-10
+                  - text: ago
+                - generic [ref=f10e298]:
+                  - generic [ref=f10e299]:
+                    - link [ref=f10e301] [cursor=pointer]:
+                      - /url: /reactions?object_id=11824&object_type=Journal
+                    - generic "Actions" [ref=f10e306] [cursor=pointer]
+                  - link "#3" [ref=f10e309] [cursor=pointer]:
+                    - /url: "#note-3"
+              - list [ref=f10e311]:
+                - listitem [ref=f10e312]:
+                  - strong [ref=f10e313]: Status
+                  - text: changed from Resolved to Closed
+        - generic [ref=f10e314]:
+          - link "Edit" [ref=f10e315] [cursor=pointer]:
+            - /url: /issues/8033/edit
+          - link "Log time" [ref=f10e319] [cursor=pointer]:
+            - /url: /issues/8033/time_entries/new
+          - link "Watch" [ref=f10e323] [cursor=pointer]:
+            - /url: /watchers/watch?object_id=8033&object_type=issue
+          - generic "Actions" [ref=f10e329] [cursor=pointer]
+        - text: pre pre
+        - paragraph [ref=f10e332]:
+          - text: "Also available in:"
+          - link "PDF" [ref=f10e334] [cursor=pointer]:
+            - /url: /issues/8033.pdf
+          - generic [ref=f10e335]:
+            - text: "|"
+            - link "Atom" [ref=f10e336] [cursor=pointer]:
+              - /url: /issues/8033.atom?key=4f95059c5b96cc271ee3d3e3f7958989041ee72a
+    - generic [ref=f10e337]:
+      - text: Powered by
+      - link "Redmine" [ref=f10e338] [cursor=pointer]:
+        - /url: https://www.redmine.org/
+      - text: © 2006-2026 Jean-Philippe Lang
+  - log [ref=f10e339]
+  - log [ref=f10e340]
+  - log [ref=f10e341]
+  - log [ref=f10e342]
+  - log [ref=f10e343]
+  - log [ref=f10e344]
+  - log [ref=f10e345]
+  - log [ref=f10e346]
+  - log [ref=f10e347]
+  - log [ref=f10e348]
+  - log [ref=f10e349]
+  - log [ref=f10e350]
+  - log [ref=f10e351]
+  - log [ref=f10e352]
+  - log [ref=f10e353]
+  - log [ref=f10e354]
+  - log [ref=f10e355]
+  - log [ref=f10e356]
+  - log [ref=f10e357]
+  - log [ref=f10e358]
+  - log [ref=f10e359]
+  - log [ref=f10e360]
+  - log [ref=f10e361]
+  - log [ref=f10e362]
+  - log [ref=f10e363]
+  - log [ref=f10e364]
+  - log [ref=f10e365]
+  - log [ref=f10e366]
+  - log [ref=f10e367]
+  - log [ref=f10e368]
+  - log [ref=f10e369]
+  - log [ref=f10e370]
+  - log [ref=f10e371]
+  - log [ref=f10e372]
+  - log [ref=f10e373]
+  - log [ref=f10e374]
+  - log [ref=f10e375]
+  - log [ref=f10e376]
+  - log [ref=f10e377]
+  - log [ref=f10e378]
+  - log [ref=f10e379]
+  - log [ref=f10e380]
+  - log [ref=f10e381]
+  - log [ref=f10e382]
+  - log [ref=f10e383]
+  - log [ref=f10e384]
+  - log [ref=f10e385]
+  - log [ref=f10e386]
+  - log [ref=f10e387]
+  - log [ref=f10e388]
+  - log [ref=f10e389]
+  - log [ref=f10e390]
+  - log [ref=f10e391]
+  - log [ref=f10e392]
+  - log [ref=f10e393]
+  - log [ref=f10e394]
+  - log [ref=f10e395]
+  - log [ref=f10e396]
+  - log [ref=f10e397]
+  - log [ref=f10e398]
+  - log [ref=f10e399]
+  - log [ref=f10e400]
+  - log [ref=f10e401]
+  - log [ref=f10e402]
+  - log [ref=f10e403]
+  - log [ref=f10e404]
+  - status [ref=f10e405]
+  - status [ref=f10e406]

@@ -1,0 +1,324 @@
+- generic [active] [ref=f14e1]:
+  - generic [ref=f14e2]:
+    - navigation [ref=f14e3]:
+      - list [ref=f14e6]:
+        - listitem [ref=f14e7]:
+          - link "Home" [ref=f14e8] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=f14e9]:
+          - link "My page" [ref=f14e10] [cursor=pointer]:
+            - /url: /my/page
+        - listitem [ref=f14e11]:
+          - link "Projects" [ref=f14e12] [cursor=pointer]:
+            - /url: /projects
+        - listitem [ref=f14e13]:
+          - link "Help" [ref=f14e14] [cursor=pointer]:
+            - /url: https://www.redmine.org/guide
+      - link [ref=f14e17] [cursor=pointer]:
+        - /url: "#"
+        - img [ref=f14e18]: AK
+    - generic [ref=f14e19]:
+      - generic [ref=f14e20]:
+        - generic [ref=f14e21]:
+          - generic [ref=f14e22]:
+            - link "Search" [ref=f14e23] [cursor=pointer]:
+              - /url: /projects/calsoft-v3/search
+            - text: ":"
+          - textbox "Search:" [ref=f14e24]
+        - generic [ref=f14e25]:
+          - generic [ref=f14e26] [cursor=pointer]: Calsoft-v3
+          - text: ✓ ✓
+      - heading "Calsoft-v3" [level=1] [ref=f14e27]
+      - list [ref=f14e30]:
+        - listitem [ref=f14e31]:
+          - link "+" [ref=f14e32] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=f14e33]:
+          - link "Overview" [ref=f14e34] [cursor=pointer]:
+            - /url: /projects/calsoft-v3
+        - listitem [ref=f14e35]:
+          - link "Activity" [ref=f14e36] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/activity
+        - listitem [ref=f14e37]:
+          - link "Issues" [ref=f14e38] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/issues
+        - listitem [ref=f14e39]:
+          - link "Spent time" [ref=f14e40] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/time_entries
+        - listitem [ref=f14e41]:
+          - link "Gantt" [ref=f14e42] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/issues/gantt
+        - listitem [ref=f14e43]:
+          - link "Calendar" [ref=f14e44] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/issues/calendar
+        - listitem [ref=f14e45]:
+          - link "News" [ref=f14e46] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/news
+        - listitem [ref=f14e47]:
+          - link "Documents" [ref=f14e48] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/documents
+        - listitem [ref=f14e49]:
+          - link "Wiki" [ref=f14e50] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/wiki
+        - listitem [ref=f14e51]:
+          - link "Files" [ref=f14e52] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/files
+        - listitem [ref=f14e53]:
+          - link "Settings" [ref=f14e54] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/settings
+    - generic [ref=f14e55]:
+      - generic [ref=f14e56]:
+        - link [ref=f14e58] [cursor=pointer]:
+          - /url: "#"
+        - generic [ref=f14e61]:
+          - heading "Custom queries" [level=3] [ref=f14e62]
+          - list [ref=f14e63]:
+            - listitem [ref=f14e64]:
+              - link "Issues assigned to me" [ref=f14e65] [cursor=pointer]:
+                - /url: /projects/calsoft-v3/issues?query_id=1
+            - listitem [ref=f14e66]:
+              - link "Reported issues" [ref=f14e67] [cursor=pointer]:
+                - /url: /projects/calsoft-v3/issues?query_id=2
+            - listitem [ref=f14e68]:
+              - link "Updated issues" [ref=f14e69] [cursor=pointer]:
+                - /url: /projects/calsoft-v3/issues?query_id=3
+            - listitem [ref=f14e70]:
+              - link "Watched issues" [ref=f14e71] [cursor=pointer]:
+                - /url: /projects/calsoft-v3/issues?query_id=4
+      - generic [ref=f14e72]:
+        - generic [ref=f14e73]: Successful update.
+        - generic [ref=f14e76]:
+          - link "Edit" [ref=f14e77] [cursor=pointer]:
+            - /url: /issues/8035/edit
+          - link "Log time" [ref=f14e81] [cursor=pointer]:
+            - /url: /issues/8035/time_entries/new
+          - link "Watch" [ref=f14e85] [cursor=pointer]:
+            - /url: /watchers/watch?object_id=8035&object_type=issue
+          - generic "Actions" [ref=f14e91] [cursor=pointer]
+        - 'heading "Bug #8035" [level=2] [ref=f14e94]'
+        - text: open
+        - generic [ref=f14e95]:
+          - generic:
+            - 'img "Author: ajithkumar K" [ref=f14e96]': AK
+            - 'img "Assignee: balaji E" [ref=f14e97]': BE
+          - heading "WhatsApp Contact – Contact Group overlay blocks Save until dismissed (WA_CONTACT_025, 026)" [level=3] [ref=f14e101]
+          - link [ref=f14e104] [cursor=pointer]:
+            - /url: /reactions?object_id=8035&object_type=Issue
+          - paragraph [ref=f14e107]:
+            - text: Added by
+            - link "ajithkumar K" [ref=f14e108] [cursor=pointer]:
+              - /url: /users/13
+            - link "1 day" [ref=f14e109] [cursor=pointer]:
+              - /url: /projects/calsoft-v3/activity?from=2026-12-09
+            - text: ago. Updated
+            - link "less than a minute" [ref=f14e110] [cursor=pointer]:
+              - /url: /projects/calsoft-v3/activity?from=2026-12-10
+            - text: ago.
+          - generic [ref=f14e112]:
+            - generic [ref=f14e113]:
+              - generic [ref=f14e114]:
+                - generic [ref=f14e115]: "Status:"
+                - generic [ref=f14e116]: Re-open
+              - generic [ref=f14e117]:
+                - generic [ref=f14e118]: "Priority:"
+                - generic [ref=f14e119]: Normal
+              - generic [ref=f14e120]:
+                - generic [ref=f14e121]: "Assignee:"
+                - link "balaji E" [ref=f14e123] [cursor=pointer]:
+                  - /url: /users/8
+            - generic [ref=f14e124]:
+              - generic [ref=f14e125]: "Start date:"
+              - generic [ref=f14e127]: "Due date:"
+              - generic [ref=f14e129]:
+                - generic [ref=f14e130]: "% Done:"
+                - generic [ref=f14e131]:
+                  - table [ref=f14e132]:
+                    - rowgroup [ref=f14e133]:
+                      - row [ref=f14e134]:
+                        - cell [ref=f14e135]
+                  - paragraph [ref=f14e136]: 0%
+              - generic [ref=f14e137]: "Estimated time:"
+          - separator [ref=f14e139]
+          - generic [ref=f14e140]:
+            - link "Quote" [ref=f14e142] [cursor=pointer]:
+              - /url: "#"
+            - paragraph [ref=f14e146]:
+              - strong [ref=f14e147]: Description
+            - generic [ref=f14e148]:
+              - paragraph [ref=f14e149]: Short Description The Contact Group dropdown overlay remains open after selecting a group and intercepts the click intended for Save. In the reproduced state, pressing Escape closed the overlay, after which Save worked.
+              - paragraph [ref=f14e150]: Steps to Reproduce
+              - list [ref=f14e151]:
+                - listitem [ref=f14e152]: Log in to dev.flowzo.ai using the authorized WhatsApp admin test account.
+                - listitem [ref=f14e153]: Open WhatsApp Contacts and start creating a contact.
+                - listitem [ref=f14e154]: Select a Contact Group (reproduced with the group "test").
+                - listitem [ref=f14e155]: Click Save while the group dropdown is still open.
+              - paragraph [ref=f14e156]: Actual Result The overlay/backdrop intercepts the click, and the contact is not submitted until the dropdown is dismissed. Pressing Escape dismisses it; Save then works. This is a one-click usability issue, not a persistent inability to save.
+              - paragraph [ref=f14e157]: Expected Result Clicking Save should submit the contact, or reliably dismiss the dropdown so the Save action can be performed without a separate keyboard action.
+              - paragraph [ref=f14e158]:
+                - text: Page URL
+                - link "https://dev.flowzo.ai/whatsAppContact" [ref=f14e159] [cursor=pointer]:
+                  - /url: https://dev.flowzo.ai/whatsAppContact
+              - paragraph [ref=f14e160]:
+                - text: Username
+                - link "whatsappadmin@gmail.com" [ref=f14e161] [cursor=pointer]:
+                  - /url: mailto:whatsappadmin@gmail.com
+              - paragraph [ref=f14e162]: Test Case IDs WA_CONTACT_025, WA_CONTACT_026
+              - paragraph [ref=f14e163]: "Run: Chromium, 2026-12-09. Password intentionally omitted."
+          - separator [ref=f14e164]
+          - paragraph [ref=f14e165]:
+            - strong [ref=f14e166]: Files
+          - generic [ref=f14e167]:
+            - link "Edit attached files" [ref=f14e169] [cursor=pointer]:
+              - /url: /attachments/issues/8035/edit
+            - table [ref=f14e172]:
+              - rowgroup [ref=f14e173]:
+                - row [ref=f14e174]:
+                  - cell [ref=f14e175]:
+                    - link "wa-contact-025-save-blocked-by-group-overlay.png" [ref=f14e176] [cursor=pointer]:
+                      - /url: /attachments/10191
+                    - text: (55.3 KB)
+                    - link "Download" [ref=f14e180] [cursor=pointer]:
+                      - /url: /attachments/download/10191/wa-contact-025-save-blocked-by-group-overlay.png
+                  - 'cell "WA_CONTACT_025 reproduction: test group selected; overlay/backdrop remains open over Save." [ref=f14e183]'
+                  - cell "ajithkumar K, 12/09/2026 03:51 PM" [ref=f14e184]
+                  - cell [ref=f14e185]:
+                    - link "Delete" [ref=f14e186] [cursor=pointer]:
+                      - /url: /attachments/10191
+          - separator [ref=f14e189]
+          - generic [ref=f14e190]:
+            - link "Add" [ref=f14e192] [cursor=pointer]:
+              - /url: /projects/calsoft-v3/issues/new?back_url=%2Fissues%2F8035&issue%5Bparent_issue_id%5D=8035&issue%5Btracker_id%5D=1
+            - paragraph [ref=f14e196]:
+              - strong [ref=f14e197]: Subtasks
+          - separator [ref=f14e198]
+          - generic [ref=f14e199]:
+            - link "Add" [ref=f14e201] [cursor=pointer]:
+              - /url: "#"
+            - paragraph [ref=f14e205]:
+              - strong [ref=f14e206]: Related issues
+        - generic [ref=f14e207]:
+          - list [ref=f14e209]:
+            - listitem [ref=f14e210]:
+              - link "History" [ref=f14e211] [cursor=pointer]:
+                - /url: /issues/8035?tab=history
+            - listitem [ref=f14e212]:
+              - link "Notes" [ref=f14e213] [cursor=pointer]:
+                - /url: /issues/8035?tab=notes
+            - listitem [ref=f14e214]:
+              - link "Property changes" [ref=f14e215] [cursor=pointer]:
+                - /url: /issues/8035?tab=properties
+          - generic [ref=f14e218]:
+            - heading [level=4] [ref=f14e219]:
+              - generic [ref=f14e220]:
+                - img [ref=f14e221]: AK
+                - text: Updated by
+                - link "ajithkumar K" [ref=f14e222] [cursor=pointer]:
+                  - /url: /users/13
+                - link "less than a minute" [ref=f14e223] [cursor=pointer]:
+                  - /url: /projects/calsoft-v3/activity?from=2026-12-10
+                - text: ago
+              - generic [ref=f14e224]:
+                - generic [ref=f14e225]:
+                  - link [ref=f14e227] [cursor=pointer]:
+                    - /url: /reactions?object_id=11828&object_type=Journal
+                  - link "Quote" [ref=f14e230] [cursor=pointer]:
+                    - /url: "#"
+                  - generic "Actions" [ref=f14e235] [cursor=pointer]
+                - link "#4" [ref=f14e238] [cursor=pointer]:
+                  - /url: "#note-4"
+            - generic [ref=f14e239]:
+              - list [ref=f14e240]:
+                - listitem [ref=f14e241]:
+                  - strong [ref=f14e242]: Status
+                  - text: changed from Resolved to Re-open
+              - paragraph [ref=f14e244]: "Reopened after the full Chromium regression on 2026-12-10. WA_CONTACT_052 reproduced the issue: after selecting the Contact Group, the overlay backdrop intercepted Playwright's Save click for 5 seconds. Please address the overlay behavior before resolving again."
+        - generic [ref=f14e245]:
+          - link "Edit" [ref=f14e246] [cursor=pointer]:
+            - /url: /issues/8035/edit
+          - link "Log time" [ref=f14e250] [cursor=pointer]:
+            - /url: /issues/8035/time_entries/new
+          - link "Watch" [ref=f14e254] [cursor=pointer]:
+            - /url: /watchers/watch?object_id=8035&object_type=issue
+          - generic "Actions" [ref=f14e260] [cursor=pointer]
+        - text: pre pre
+        - paragraph [ref=f14e263]:
+          - text: "Also available in:"
+          - link "PDF" [ref=f14e265] [cursor=pointer]:
+            - /url: /issues/8035.pdf
+          - generic [ref=f14e266]:
+            - text: "|"
+            - link "Atom" [ref=f14e267] [cursor=pointer]:
+              - /url: /issues/8035.atom?key=4f95059c5b96cc271ee3d3e3f7958989041ee72a
+    - generic [ref=f14e268]:
+      - text: Powered by
+      - link "Redmine" [ref=f14e269] [cursor=pointer]:
+        - /url: https://www.redmine.org/
+      - text: © 2006-2026 Jean-Philippe Lang
+  - log [ref=f14e270]
+  - log [ref=f14e271]
+  - log [ref=f14e272]
+  - log [ref=f14e273]
+  - log [ref=f14e274]
+  - log [ref=f14e275]
+  - log [ref=f14e276]
+  - log [ref=f14e277]
+  - log [ref=f14e278]
+  - log [ref=f14e279]
+  - log [ref=f14e280]
+  - log [ref=f14e281]
+  - log [ref=f14e282]
+  - log [ref=f14e283]
+  - log [ref=f14e284]
+  - log [ref=f14e285]
+  - log [ref=f14e286]
+  - log [ref=f14e287]
+  - log [ref=f14e288]
+  - log [ref=f14e289]
+  - log [ref=f14e290]
+  - log [ref=f14e291]
+  - log [ref=f14e292]
+  - log [ref=f14e293]
+  - log [ref=f14e294]
+  - log [ref=f14e295]
+  - log [ref=f14e296]
+  - log [ref=f14e297]
+  - log [ref=f14e298]
+  - log [ref=f14e299]
+  - log [ref=f14e300]
+  - log [ref=f14e301]
+  - log [ref=f14e302]
+  - log [ref=f14e303]
+  - log [ref=f14e304]
+  - log [ref=f14e305]
+  - log [ref=f14e306]
+  - log [ref=f14e307]
+  - log [ref=f14e308]
+  - log [ref=f14e309]
+  - log [ref=f14e310]
+  - log [ref=f14e311]
+  - log [ref=f14e312]
+  - log [ref=f14e313]
+  - log [ref=f14e314]
+  - log [ref=f14e315]
+  - log [ref=f14e316]
+  - log [ref=f14e317]
+  - log [ref=f14e318]
+  - log [ref=f14e319]
+  - log [ref=f14e320]
+  - log [ref=f14e321]
+  - log [ref=f14e322]
+  - log [ref=f14e323]
+  - log [ref=f14e324]
+  - log [ref=f14e325]
+  - log [ref=f14e326]
+  - log [ref=f14e327]
+  - log [ref=f14e328]
+  - log [ref=f14e329]
+  - log [ref=f14e330]
+  - log [ref=f14e331]
+  - log [ref=f14e332]
+  - log [ref=f14e333]
+  - log [ref=f14e334]
+  - log [ref=f14e335]
+  - status [ref=f14e336]
+  - status [ref=f14e337]

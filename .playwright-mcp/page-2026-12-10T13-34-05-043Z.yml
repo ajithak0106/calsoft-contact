@@ -1,0 +1,21 @@
+- generic [ref=f5e2]:
+  - navigation [ref=f5e3]:
+    - list [ref=f5e6]:
+      - listitem [ref=f5e7]:
+        - link "Sign in" [ref=f5e8] [cursor=pointer]:
+          - /url: /login
+  - heading "Calsoft" [level=1] [ref=f5e10]
+  - generic [ref=f5e14]:
+    - generic [ref=f5e15]: Login
+    - textbox "Login" [active] [ref=f5e16]
+    - generic [ref=f5e17]:
+      - text: Password
+      - link "Lost password" [ref=f5e18] [cursor=pointer]:
+        - /url: /account/lost_password
+    - textbox "Password Lost password" [ref=f5e19]
+    - button "Login" [ref=f5e20] [cursor=pointer]
+  - generic [ref=f5e21]:
+    - text: Powered by
+    - link "Redmine" [ref=f5e22] [cursor=pointer]:
+      - /url: https://www.redmine.org/
+    - text: © 2006-2026 Jean-Philippe Lang

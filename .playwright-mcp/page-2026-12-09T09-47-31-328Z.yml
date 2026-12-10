@@ -1,0 +1,403 @@
+- generic [ref=f23e4]:
+  - generic [ref=f23e7]:
+    - generic [ref=f23e14] [cursor=pointer]:
+      - img [aria-hidden] [ref=f23e15]: dashboard
+      - generic [ref=f23e16]: DashBoard
+    - generic [ref=f23e20] [cursor=pointer]:
+      - img [aria-hidden] [ref=f23e21]: support_agent
+      - generic [ref=f23e22]: Support Ticket
+    - generic [ref=f23e24]: Contact
+    - generic [ref=f23e33] [cursor=pointer]:
+      - img [aria-hidden] [ref=f23e34]: fiber_smart_record
+      - generic [ref=f23e35]: Support Ticket Automation
+    - generic [ref=f23e39] [cursor=pointer]:
+      - img [aria-hidden] [ref=f23e40]: chat
+      - generic [ref=f23e41]: WhatsApp Chat
+    - generic [ref=f23e45] [cursor=pointer]:
+      - img [aria-hidden] [ref=f23e46]: send_to_mobile
+      - generic [ref=f23e47]: Push Notifications
+    - generic [ref=f23e51] [cursor=pointer]:
+      - img [aria-hidden] [ref=f23e52]: calendar_month
+      - generic [ref=f23e53]: Google Calender
+    - generic [ref=f23e57] [cursor=pointer]:
+      - img [aria-hidden] [ref=f23e58]: bar_chart
+      - generic [ref=f23e59]: Reports
+    - generic [ref=f23e63] [cursor=pointer]:
+      - img [aria-hidden] [ref=f23e64]: person
+      - generic [ref=f23e65]: User
+    - generic [ref=f23e69] [cursor=pointer]:
+      - img [aria-hidden] [ref=f23e70]: groups
+      - generic [ref=f23e71]: CRM
+    - generic [ref=f23e75] [cursor=pointer]:
+      - img [aria-hidden] [ref=f23e76]: settings
+      - generic [ref=f23e77]: WhatsApp Setting
+    - generic [ref=f23e81] [cursor=pointer]:
+      - img [aria-hidden] [ref=f23e82]: group
+      - generic [ref=f23e83]: WhatsApp ContactGroup
+    - generic [ref=f23e87] [cursor=pointer]:
+      - img [aria-hidden] [ref=f23e88]: person
+      - generic [ref=f23e89]: WhatsApp Contact
+    - generic [ref=f23e93] [cursor=pointer]:
+      - img [aria-hidden] [ref=f23e94]: developer_board
+      - generic [ref=f23e95]: Template Screen
+    - generic [ref=f23e99] [cursor=pointer]:
+      - img [aria-hidden] [ref=f23e100]: list
+      - generic [ref=f23e101]: WhatsApp Message Logs
+    - generic [ref=f23e105] [cursor=pointer]:
+      - img [aria-hidden] [ref=f23e106]: reply_all
+      - generic [ref=f23e107]: Bot Replies List
+    - generic [ref=f23e111] [cursor=pointer]:
+      - img [aria-hidden] [ref=f23e112]: usb
+      - generic [ref=f23e113]: Bot Flows
+    - generic [ref=f23e117] [cursor=pointer]:
+      - img [aria-hidden] [ref=f23e118]: outlined_flag
+      - generic [ref=f23e119]: WhatsApp Campaign
+    - generic [ref=f23e123] [cursor=pointer]:
+      - img [aria-hidden] [ref=f23e124]: qr_code
+      - generic [ref=f23e125]: QR Code
+    - generic [ref=f23e129] [cursor=pointer]:
+      - img [aria-hidden] [ref=f23e130]: settings
+      - generic [ref=f23e131]: System
+    - generic [ref=f23e135] [cursor=pointer]:
+      - img [aria-hidden] [ref=f23e136]: diversity_3
+      - generic [ref=f23e137]: HR
+    - generic [ref=f23e141] [cursor=pointer]:
+      - img [aria-hidden] [ref=f23e142]: support_agent
+      - generic [ref=f23e143]: Support Ticket
+    - generic [ref=f23e147] [cursor=pointer]:
+      - img [aria-hidden] [ref=f23e148]: dynamic_feed
+      - generic [ref=f23e149]: Catalog
+  - generic [ref=f23e155]:
+    - generic [ref=f23e156]:
+      - button [ref=f23e157] [cursor=pointer]
+      - generic [ref=f23e163] [cursor=pointer]:
+        - img [aria-hidden] [ref=f23e164]: search
+        - generic [ref=f23e165]: Search Menu
+        - img [aria-hidden] [ref=f23e166]: arrow_drop_down
+      - generic [ref=f23e167]:
+        - generic [ref=f23e169]:
+          - button [ref=f23e170] [cursor=pointer]
+          - button "7" [ref=f23e1144] [cursor=pointer]
+          - button [ref=f23e180] [cursor=pointer]
+          - button [ref=f23e185] [cursor=pointer]
+          - button [ref=f23e190] [cursor=pointer]:
+            - img [aria-hidden] [ref=f23e192]: chat
+          - button [ref=f23e193] [cursor=pointer]:
+            - img [aria-hidden] [ref=f23e195]: wb_sunny
+          - generic [ref=f23e196] [cursor=pointer]:
+            - img [aria-hidden] [ref=f23e198]: account_circle
+            - generic [ref=f23e200]:
+              - generic [ref=f23e201]: whatsappadmin
+              - generic [ref=f23e202]: ADMIN
+            - img [aria-hidden] [ref=f23e203]: expand_more
+        - generic [ref=f23e204]:
+          - generic [ref=f23e205]:
+            - generic [ref=f23e206]: What's new
+            - generic [ref=f23e207]:
+              - button [ref=f23e208] [cursor=pointer]:
+                - img [aria-hidden] [ref=f23e210]: search
+              - button [ref=f23e211] [cursor=pointer]:
+                - img [aria-hidden] [ref=f23e213]: close
+          - generic [ref=f23e392]:
+            - generic [ref=f23e393]:
+              - generic [ref=f23e394]: tags
+              - generic [ref=f23e395]: 30 July 2026
+            - heading "Tags Enhancement" [level=3] [ref=f23e1145]
+            - paragraph [ref=f23e397]: The Tags field now supports multi-select in the Lead Detail page, allowing users to assign multiple tags to a lead for better organization and filtering.
+            - link "Tags – Features – Please click this link for more details. ›" [ref=f23e1146] [cursor=pointer]:
+              - /url: https://docs.google.com/document/d/15_pz7cyHioEDG5qJ9tTBxL0_JNkyhKZM2O7AkfzEjwg/edit?usp=sharing
+            - generic [ref=f23e400]:
+              - button "😞" [ref=f23e1147] [cursor=pointer]
+              - button "😐" [ref=f23e1148] [cursor=pointer]
+              - button "😊" [ref=f23e1149] [cursor=pointer]
+    - generic [ref=f23e3341]:
+      - generic [ref=f23e3344]:
+        - generic [ref=f23e3345]:
+          - img [aria-hidden] [ref=f23e3346]: play_circle
+          - generic [ref=f23e3347]: Need help? Watch demo video
+        - button "▶ Watch Demo" [ref=f23e3349] [cursor=pointer]
+      - generic [ref=f23e3352]:
+        - generic [ref=f23e3353]:
+          - generic [ref=f23e3354]:
+            - button [ref=f23e3355] [cursor=pointer]:
+              - img [aria-hidden] [ref=f23e3357]: keyboard_arrow_left
+            - text: Add Contact
+          - button "Save" [ref=f23e3359] [cursor=pointer]
+        - generic [ref=f23e3366]:
+          - generic [ref=f23e3367]: Add Contact
+          - generic [ref=f23e3369]:
+            - generic [ref=f23e3370]:
+              - generic [ref=f23e3374]:
+                - textbox "First Name" [ref=f23e3375]
+                - generic: First Name
+              - generic [ref=f23e3379]:
+                - textbox "Last Name" [ref=f23e3380]
+                - generic: Last Name
+            - generic [ref=f23e3381]:
+              - generic [ref=f23e3385] [cursor=pointer]:
+                - combobox "Country" [expanded] [ref=f23e3386]:
+                  - listbox "Country" [ref=f23e3424]:
+                    - option [disabled] [aria-hidden] [ref=f23e3425]:
+                      - textbox [disabled] [active] [ref=f23e3429]:
+                        - /placeholder: Search
+                    - option "Afghanistan" [ref=f23e3430]
+                    - option "Albania" [ref=f23e3432]
+                    - option "Algeria" [ref=f23e3434]
+                    - option "American Samoa" [ref=f23e3436]
+                    - option "Andorra" [ref=f23e3438]
+                    - option "Angola" [ref=f23e3440]
+                    - option "Anguilla" [ref=f23e3442]
+                    - option "Antarctica" [ref=f23e3444]
+                    - option "Antigua and Barbuda" [ref=f23e3446]
+                    - option "Argentina" [ref=f23e3448]
+                    - option "Armenia" [ref=f23e3450]
+                    - option "Aruba" [ref=f23e3452]
+                    - option "Australia" [ref=f23e3454]
+                    - option "Austria" [ref=f23e3456]
+                    - option "Azerbaijan" [ref=f23e3458]
+                    - option "Bahamas" [ref=f23e3460]
+                    - option "Bahrain" [ref=f23e3462]
+                    - option "Bangladesh" [ref=f23e3464]
+                    - option "Barbados" [ref=f23e3466]
+                    - option "Belarus" [ref=f23e3468]
+                    - option "Belgium" [ref=f23e3470]
+                    - option "Belize" [ref=f23e3472]
+                    - option "Benin" [ref=f23e3474]
+                    - option "Bermuda" [ref=f23e3476]
+                    - option "Bhutan" [ref=f23e3478]
+                    - option "Bolivia" [ref=f23e3480]
+                    - option "Bosnia and Herzegowina" [ref=f23e3482]
+                    - option "Botswana" [ref=f23e3484]
+                    - option "Bouvet Island" [ref=f23e3486]
+                    - option "Brazil" [ref=f23e3488]
+                    - option "British Indian Ocean Territory" [ref=f23e3490]
+                    - option "Brunei Darussalam" [ref=f23e3492]
+                    - option "Bulgaria" [ref=f23e3494]
+                    - option "Burkina Faso" [ref=f23e3496]
+                    - option "Burundi" [ref=f23e3498]
+                    - option "Cambodia" [ref=f23e3500]
+                    - option "Cameroon" [ref=f23e3502]
+                    - option "Canada" [ref=f23e3504]
+                    - option "Cape Verde" [ref=f23e3506]
+                    - option "Cayman Islands" [ref=f23e3508]
+                    - option "Central African Republic" [ref=f23e3510]
+                    - option "Chad" [ref=f23e3512]
+                    - option "Chile" [ref=f23e3514]
+                    - option "China" [ref=f23e3516]
+                    - option "Christmas Island" [ref=f23e3518]
+                    - option "Cocos (Keeling) Islands" [ref=f23e3520]
+                    - option "Colombia" [ref=f23e3522]
+                    - option "Comoros" [ref=f23e3524]
+                    - option "Congo Democratic Republic of" [ref=f23e3526]
+                    - option "Cook Islands" [ref=f23e3528]
+                    - option "Costa Rica" [ref=f23e3530]
+                    - option "Cote D'Ivoire" [ref=f23e3532]
+                    - option "Croatia" [ref=f23e3534]
+                    - option "Cuba" [ref=f23e3536]
+                    - option "Cyprus" [ref=f23e3538]
+                    - option "Czech Republic" [ref=f23e3540]
+                    - option "Denmark" [ref=f23e3542]
+                    - option "Djibouti" [ref=f23e3544]
+                    - option "Dominica" [ref=f23e3546]
+                    - option "Dominican Republic" [ref=f23e3548]
+                    - option "Timor-Leste" [ref=f23e3550]
+                    - option "Ecuador" [ref=f23e3552]
+                    - option "Egypt" [ref=f23e3554]
+                    - option "El Salvador" [ref=f23e3556]
+                    - option "Equatorial Guinea" [ref=f23e3558]
+                    - option "Eritrea" [ref=f23e3560]
+                    - option "Estonia" [ref=f23e3562]
+                    - option "Ethiopia" [ref=f23e3564]
+                    - option "Falkland Islands (Malvinas)" [ref=f23e3566]
+                    - option "Faroe Islands" [ref=f23e3568]
+                    - option "Fiji" [ref=f23e3570]
+                    - option "Finland" [ref=f23e3572]
+                    - option "France" [ref=f23e3574]
+                    - option "French Guiana" [ref=f23e3576]
+                    - option "French Polynesia" [ref=f23e3578]
+                    - option "French Southern Territories" [ref=f23e3580]
+                    - option "Gabon" [ref=f23e3582]
+                    - option "Gambia" [ref=f23e3584]
+                    - option "Georgia" [ref=f23e3586]
+                    - option "Germany" [ref=f23e3588]
+                    - option "Ghana" [ref=f23e3590]
+                    - option "Gibraltar" [ref=f23e3592]
+                    - option "Greece" [ref=f23e3594]
+                    - option "Greenland" [ref=f23e3596]
+                    - option "Grenada" [ref=f23e3598]
+                    - option "Guadeloupe" [ref=f23e3600]
+                    - option "Guam" [ref=f23e3602]
+                    - option "Guatemala" [ref=f23e3604]
+                    - option "Guinea" [ref=f23e3606]
+                    - option "Guinea-bissau" [ref=f23e3608]
+                    - option "Guyana" [ref=f23e3610]
+                    - option "Haiti" [ref=f23e3612]
+                    - option "Heard Island and McDonald Islands" [ref=f23e3614]
+                    - option "Honduras" [ref=f23e3616]
+                    - option "Hong Kong" [ref=f23e3618]
+                    - option "Hungary" [ref=f23e3620]
+                    - option "Iceland" [ref=f23e3622]
+                    - option "India" [ref=f23e3624]
+                    - option "Indonesia" [ref=f23e3626]
+                    - option "Iran (Islamic Republic of)" [ref=f23e3628]
+                    - option "Iraq" [ref=f23e3630]
+                    - option "Ireland" [ref=f23e3632]
+                    - option "Israel" [ref=f23e3634]
+                    - option "Italy" [ref=f23e3636]
+                    - option "Jamaica" [ref=f23e3638]
+                    - option "Japan" [ref=f23e3640]
+                    - option "Jordan" [ref=f23e3642]
+                    - option "Kazakhstan" [ref=f23e3644]
+                    - option "Kenya" [ref=f23e3646]
+                    - option "Kiribati" [ref=f23e3648]
+                    - option "Korea, Democratic People's Republic of" [ref=f23e3650]
+                    - option "South Korea" [ref=f23e3652]
+                    - option "Kuwait" [ref=f23e3654]
+                    - option "Kyrgyzstan" [ref=f23e3656]
+                    - option "Lao People's Democratic Republic" [ref=f23e3658]
+                    - option "Latvia" [ref=f23e3660]
+                    - option "Lebanon" [ref=f23e3662]
+                    - option "Lesotho" [ref=f23e3664]
+                    - option "Liberia" [ref=f23e3666]
+                    - option "Libya" [ref=f23e3668]
+                    - option "Liechtenstein" [ref=f23e3670]
+                    - option "Lithuania" [ref=f23e3672]
+                    - option "Luxembourg" [ref=f23e3674]
+                    - option "Macao" [ref=f23e3676]
+                    - option "Macedonia, The Former Yugoslav Republic of" [ref=f23e3678]
+                    - option "Madagascar" [ref=f23e3680]
+                    - option "Malawi" [ref=f23e3682]
+                    - option "Malaysia" [ref=f23e3684]
+                    - option "Maldives" [ref=f23e3686]
+                    - option "Mali" [ref=f23e3688]
+                    - option "Malta" [ref=f23e3690]
+                    - option "Marshall Islands" [ref=f23e3692]
+                    - option "Martinique" [ref=f23e3694]
+                    - option "Mauritania" [ref=f23e3696]
+                    - option "Mauritius" [ref=f23e3698]
+                    - option "Mayotte" [ref=f23e3700]
+                    - option "Mexico" [ref=f23e3702]
+                    - option "Micronesia, Federated States of" [ref=f23e3704]
+                    - option "Moldova" [ref=f23e3706]
+                    - option "Monaco" [ref=f23e3708]
+                    - option "Mongolia" [ref=f23e3710]
+                    - option "Montserrat" [ref=f23e3712]
+                    - option "Morocco" [ref=f23e3714]
+                    - option "Mozambique" [ref=f23e3716]
+                    - option "Myanmar" [ref=f23e3718]
+                    - option "Namibia" [ref=f23e3720]
+                    - option "Nauru" [ref=f23e3722]
+                    - option "Nepal" [ref=f23e3724]
+                    - option "Netherlands" [ref=f23e3726]
+                    - option "Netherlands Antilles" [ref=f23e3728]
+                    - option "New Caledonia" [ref=f23e3730]
+                    - option "New Zealand" [ref=f23e3732]
+                    - option "Nicaragua" [ref=f23e3734]
+                    - option "Niger" [ref=f23e3736]
+                    - option "Nigeria" [ref=f23e3738]
+                    - option "Niue" [ref=f23e3740]
+                    - option "Norfolk Island" [ref=f23e3742]
+                    - option "Northern Mariana Islands" [ref=f23e3744]
+                    - option "Norway" [ref=f23e3746]
+                    - option "Oman" [ref=f23e3748]
+                    - option "Pakistan" [ref=f23e3750]
+                    - option "Palau" [ref=f23e3752]
+                    - option "Panama" [ref=f23e3754]
+                    - option "Papua New Guinea" [ref=f23e3756]
+                    - option "Paraguay" [ref=f23e3758]
+                    - option "Peru" [ref=f23e3760]
+                    - option "Philippines" [ref=f23e3762]
+                    - option "Pitcairn" [ref=f23e3764]
+                    - option "Poland" [ref=f23e3766]
+                    - option "Portugal" [ref=f23e3768]
+                    - option "Puerto Rico" [ref=f23e3770]
+                    - option "Qatar" [ref=f23e3772]
+                    - option "Reunion" [ref=f23e3774]
+                    - option "Romania" [ref=f23e3776]
+                    - option "Russian Federation" [ref=f23e3778]
+                    - option "Rwanda" [ref=f23e3780]
+                    - option "Saint Kitts and Nevis" [ref=f23e3782]
+                    - option "Saint Lucia" [ref=f23e3784]
+                    - option "Saint Vincent and the Grenadines" [ref=f23e3786]
+                    - option "Samoa" [ref=f23e3788]
+                    - option "San Marino" [ref=f23e3790]
+                    - option "Sao Tome and Principe" [ref=f23e3792]
+                    - option "Saudi Arabia" [ref=f23e3794]
+                    - option "Senegal" [ref=f23e3796]
+                    - option "Seychelles" [ref=f23e3798]
+                    - option "Sierra Leone" [ref=f23e3800]
+                    - option "Singapore" [ref=f23e3802]
+                    - option "Slovakia (Slovak Republic)" [ref=f23e3804]
+                    - option "Slovenia" [ref=f23e3806]
+                    - option "Solomon Islands" [ref=f23e3808]
+                    - option "Somalia" [ref=f23e3810]
+                    - option "South Africa" [ref=f23e3812]
+                    - option "South Georgia and the South Sandwich Islands" [ref=f23e3814]
+                    - option "Spain" [ref=f23e3816]
+                    - option "Sri Lanka" [ref=f23e3818]
+                    - option "Saint Helena, Ascension and Tristan da Cunha" [ref=f23e3820]
+                    - option "St. Pierre and Miquelon" [ref=f23e3822]
+                    - option "Sudan" [ref=f23e3824]
+                    - option "Suriname" [ref=f23e3826]
+                    - option "Svalbard and Jan Mayen Islands" [ref=f23e3828]
+                    - option "Swaziland" [ref=f23e3830]
+                    - option "Sweden" [ref=f23e3832]
+                    - option "Switzerland" [ref=f23e3834]
+                    - option "Syrian Arab Republic" [ref=f23e3836]
+                    - option "Taiwan" [ref=f23e3838]
+                    - option "Tajikistan" [ref=f23e3840]
+                    - option "Tanzania, United Republic of" [ref=f23e3842]
+                    - option "Thailand" [ref=f23e3844]
+                    - option "Togo" [ref=f23e3846]
+                    - option "Tokelau" [ref=f23e3848]
+                    - option "Tonga" [ref=f23e3850]
+                    - option "Trinidad and Tobago" [ref=f23e3852]
+                    - option "Tunisia" [ref=f23e3854]
+                    - option "Turkey" [ref=f23e3856]
+                    - option "Turkmenistan" [ref=f23e3858]
+                    - option "Turks and Caicos Islands" [ref=f23e3860]
+                    - option "Tuvalu" [ref=f23e3862]
+                    - option "Uganda" [ref=f23e3864]
+                    - option "Ukraine" [ref=f23e3866]
+                    - option "United Arab Emirates" [ref=f23e3868]
+                    - option "United Kingdom" [ref=f23e3870]
+                    - option "United States" [ref=f23e3872]
+                    - option "United States Minor Outlying Islands" [ref=f23e3874]
+                    - option "Uruguay" [ref=f23e3876]
+                    - option "Uzbekistan" [ref=f23e3878]
+                    - option "Vanuatu" [ref=f23e3880]
+                    - option "Vatican City State (Holy See)" [ref=f23e3882]
+                    - option "Venezuela" [ref=f23e3884]
+                    - option "Vietnam" [ref=f23e3886]
+                    - option "Virgin Islands (British)" [ref=f23e3888]
+                    - option "Virgin Islands (U.S.)" [ref=f23e3890]
+                    - option "Wallis and Futuna Islands" [ref=f23e3892]
+                    - option "Western Sahara" [ref=f23e3894]
+                    - option "Yemen" [ref=f23e3896]
+                    - option "Serbia" [ref=f23e3898]
+                    - option "Zambia" [ref=f23e3900]
+                    - option "Zimbabwe" [ref=f23e3902]
+                    - option "Aaland Islands" [ref=f23e3904]
+                    - option "Palestine" [ref=f23e3906]
+                    - option "Montenegro" [ref=f23e3908]
+                    - option "Guernsey" [ref=f23e3910]
+                    - option "Isle of Man" [ref=f23e3912]
+                    - option "Jersey" [ref=f23e3914]
+                    - option "Curaçao" [ref=f23e3916]
+                    - option "Ivory Coast" [ref=f23e3918]
+                    - option "Kosovo" [ref=f23e3920]
+                    - option "ALL" [ref=f23e3922]
+                - generic: Country
+              - generic [ref=f23e3395]:
+                - textbox "Mobile Number" [ref=f23e3396]
+                - generic: Mobile Number *
+            - generic [ref=f23e3397]:
+              - generic [ref=f23e3401] [cursor=pointer]:
+                - combobox "Language Code" [ref=f23e3402]
+                - generic: Language Code
+              - generic [ref=f23e3411]:
+                - textbox "Email" [ref=f23e3412]
+                - generic: Email
+            - generic [ref=f23e3417] [cursor=pointer]:
+              - combobox "Contact Group" [ref=f23e3418]
+              - generic: Contact Group

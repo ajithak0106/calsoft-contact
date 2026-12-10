@@ -1,0 +1,2 @@
+[    1134ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://api.github.com/repos/webhooksite/docs/releases/latest:1
+[    3404ms] [ERROR] Failed to set referrer policy: The value '' is not one of 'no-referrer', 'no-referrer-when-downgrade', 'origin', 'origin-when-cross-origin', 'same-origin', 'strict-origin', 'strict-origin-when-cross-origin', or 'unsafe-url'. The referrer policy has been left unchanged. @ :1

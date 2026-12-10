@@ -1,0 +1,9 @@
+[    1771ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://dev.flowzo.ai/polyfills.e3943e6fd4ca48d9.js:1
+[    2019ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ https://dev.flowzo.ai/whatsAppContact:1
+[    2205ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-admin-1.0-SNAPSHOT/api/subscription/summary:1
+[    2209ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-core-1.0-SNAPSHOT/api/access/user/id:1
+[    2381ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://dev.flowzo.ai/ecom-gateway/ecom-svc-sales-1.0-SNAPSHOT/api/uploadUserActivity/batch:1
+[    2568ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://dev.flowzo.ai/polyfills.e3943e6fd4ca48d9.js:1
+[    3344ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ https://dev.flowzo.ai/unauthorized?reason=concurrent:1
+[   64273ms] [ERROR] Not signed in with the identity provider. @ https://dev.flowzo.ai/sign-out:1
+[   65101ms] [ERROR] [GSI_LOGGER]: FedCM get() rejects with NetworkError: Error retrieving a token. @ https://accounts.google.com/gsi/client:89

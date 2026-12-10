@@ -1,0 +1,232 @@
+- generic [ref=f4e1]:
+  - generic [ref=f4e2]:
+    - navigation [ref=f4e3]:
+      - list [ref=f4e6]:
+        - listitem [ref=f4e7]:
+          - link "Home" [ref=f4e8] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=f4e9]:
+          - link "My page" [ref=f4e10] [cursor=pointer]:
+            - /url: /my/page
+        - listitem [ref=f4e11]:
+          - link "Projects" [ref=f4e12] [cursor=pointer]:
+            - /url: /projects
+        - listitem [ref=f4e13]:
+          - link "Help" [ref=f4e14] [cursor=pointer]:
+            - /url: https://www.redmine.org/guide
+      - link [ref=f4e17] [cursor=pointer]:
+        - /url: "#"
+        - img [ref=f4e18]: AK
+    - generic [ref=f4e19]:
+      - generic [ref=f4e20]:
+        - generic [ref=f4e21]:
+          - generic [ref=f4e22]:
+            - link "Search" [ref=f4e23] [cursor=pointer]:
+              - /url: /projects/calsoft-v3/search
+            - text: ":"
+          - textbox "Search:" [ref=f4e24]
+        - generic [ref=f4e25]:
+          - generic [ref=f4e26] [cursor=pointer]: Calsoft-v3
+          - text: ✓ ✓
+      - heading "Calsoft-v3" [level=1] [ref=f4e27]
+      - list [ref=f4e30]:
+        - listitem [ref=f4e31]:
+          - link "+" [ref=f4e32] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=f4e33]:
+          - link "Overview" [ref=f4e34] [cursor=pointer]:
+            - /url: /projects/calsoft-v3
+        - listitem [ref=f4e35]:
+          - link "Activity" [ref=f4e36] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/activity
+        - listitem [ref=f4e37]:
+          - link "Issues" [ref=f4e38] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/issues
+        - listitem [ref=f4e39]:
+          - link "Spent time" [ref=f4e40] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/time_entries
+        - listitem [ref=f4e41]:
+          - link "Gantt" [ref=f4e42] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/issues/gantt
+        - listitem [ref=f4e43]:
+          - link "Calendar" [ref=f4e44] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/issues/calendar
+        - listitem [ref=f4e45]:
+          - link "News" [ref=f4e46] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/news
+        - listitem [ref=f4e47]:
+          - link "Documents" [ref=f4e48] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/documents
+        - listitem [ref=f4e49]:
+          - link "Wiki" [ref=f4e50] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/wiki
+        - listitem [ref=f4e51]:
+          - link "Files" [ref=f4e52] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/files
+        - listitem [ref=f4e53]:
+          - link "Settings" [ref=f4e54] [cursor=pointer]:
+            - /url: /projects/calsoft-v3/settings
+    - generic [ref=f4e56]:
+      - heading "New issue" [level=2] [ref=f4e57]
+      - generic [ref=f4e58]:
+        - generic [ref=f4e59]:
+          - generic [ref=f4e60]:
+            - paragraph [ref=f4e61]:
+              - generic [ref=f4e62]: Tracker *
+              - combobox "Tracker *" [ref=f4e63]:
+                - option "Bug" [selected]
+                - option "Feature"
+                - option "Support"
+                - option "Task"
+                - option "Dev-completed"
+            - paragraph [ref=f4e64]:
+              - generic [ref=f4e65]: Subject *
+              - textbox "Subject *" [active] [ref=f4e66]
+            - paragraph [ref=f4e67]:
+              - generic [ref=f4e68]: Description
+              - generic [ref=f4e70]:
+                - list [ref=f4e72]:
+                  - listitem [ref=f4e73]:
+                    - link "Edit" [ref=f4e74] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=f4e75]:
+                    - link "Preview" [ref=f4e76] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=f4e77]:
+                    - generic [ref=f4e78]:
+                      - button "Strong (Ctrl+B)" [ref=f4e79] [cursor=pointer]
+                      - button "Italic (Ctrl+I)" [ref=f4e80] [cursor=pointer]
+                      - button "Underline (Ctrl+U)" [ref=f4e81] [cursor=pointer]
+                      - button "Deleted" [ref=f4e82] [cursor=pointer]
+                      - button "Inline Code" [ref=f4e83] [cursor=pointer]
+                      - button "Heading 1" [ref=f4e84] [cursor=pointer]
+                      - button "Heading 2" [ref=f4e85] [cursor=pointer]
+                      - button "Heading 3" [ref=f4e86] [cursor=pointer]
+                      - button "Unordered list" [ref=f4e87] [cursor=pointer]
+                      - button "Ordered list" [ref=f4e88] [cursor=pointer]
+                      - button "Task list" [ref=f4e89] [cursor=pointer]
+                      - button "Quote" [ref=f4e90] [cursor=pointer]
+                      - button "Remove Quote" [ref=f4e91] [cursor=pointer]
+                      - button "Table" [ref=f4e92] [cursor=pointer]
+                      - button "pre" [ref=f4e93] [cursor=pointer]
+                      - button "Highlighted code" [ref=f4e94] [cursor=pointer]
+                      - button "Link to a Wiki page" [ref=f4e95] [cursor=pointer]
+                      - button "Image" [ref=f4e96] [cursor=pointer]
+                      - button "Help" [ref=f4e97] [cursor=pointer]
+                - textbox "Description" [ref=f4e99]
+            - generic [ref=f4e101]:
+              - generic [ref=f4e102]:
+                - paragraph [ref=f4e103]:
+                  - generic [ref=f4e104]: Status *
+                  - combobox "Status *" [ref=f4e105]:
+                    - option "New" [selected]
+                - paragraph [ref=f4e106]:
+                  - generic [ref=f4e107]: Priority *
+                  - combobox "Priority *" [ref=f4e108]:
+                    - option "Low"
+                    - option "Normal" [selected]
+                    - option "High"
+                    - option "Urgent"
+                    - option "Immediate"
+                - paragraph [ref=f4e109]:
+                  - generic [ref=f4e110]: Assignee
+                  - combobox "Assignee" [ref=f4e111]:
+                    - option [selected]
+                    - option "<< me >>"
+                    - option "ajithkumar K"
+                    - option "ashokbalaji B"
+                    - option "Baladurga Baladurga"
+                    - option "balaji E"
+                    - option "balamurugan V"
+                    - option "deepakraj P"
+                    - option "dharani dharani"
+                    - option "Dharanidharan Dharanidharan"
+                    - option "guruprasanth S"
+                    - option "iyswaryalakshmi K"
+                    - option "kareshma V"
+                    - option "kiswar kiswar"
+                    - option "latchaya V"
+                    - option "MD Farooq"
+                    - option "nandhini v"
+                    - option "nelson m"
+                    - option "parkavan p"
+                    - option "Prabhu B"
+                    - option "prathap S"
+                    - option "Praveen V"
+                    - option "Pravin S"
+                    - option "priya m"
+                    - option "reeta reeta"
+                    - option "santhosh DT"
+                    - option "satheesh r"
+                    - option "siva siva"
+                    - option "yeshwanth V"
+                  - link "Assign to me" [ref=f4e112] [cursor=pointer]:
+                    - /url: "#"
+              - generic [ref=f4e113]:
+                - paragraph [ref=f4e114]:
+                  - generic [ref=f4e115]: Parent task
+                  - textbox "Parent task" [ref=f4e116]
+                - paragraph [ref=f4e117]:
+                  - generic [ref=f4e118]: Start date
+                  - textbox "Start date" [ref=f4e119]
+                - paragraph [ref=f4e120]:
+                  - generic [ref=f4e121]: Due date
+                  - textbox "Due date" [ref=f4e122]
+                - paragraph [ref=f4e123]:
+                  - generic [ref=f4e124]: Estimated time
+                  - textbox "Estimated time" [ref=f4e125]:
+                    - /placeholder: h:mm
+                  - text: Hours
+                - paragraph [ref=f4e126]:
+                  - generic [ref=f4e127]: "% Done"
+                  - combobox "% Done" [ref=f4e128]:
+                    - option "0 %" [selected]
+                    - option "10 %"
+                    - option "20 %"
+                    - option "30 %"
+                    - option "40 %"
+                    - option "50 %"
+                    - option "60 %"
+                    - option "70 %"
+                    - option "80 %"
+                    - option "90 %"
+                    - option "100 %"
+          - paragraph [ref=f4e129]:
+            - generic [ref=f4e130]: Files
+            - generic [ref=f4e132]:
+              - button "Choose File" [ref=f4e133]
+              - text: "(Maximum size: 5 MB)"
+        - button "Create" [ref=f4e134] [cursor=pointer]
+        - button "Create and add another" [ref=f4e135] [cursor=pointer]
+    - generic [ref=f4e136]:
+      - text: Powered by
+      - link "Redmine" [ref=f4e137] [cursor=pointer]:
+        - /url: https://www.redmine.org/
+      - text: © 2006-2026 Jean-Philippe Lang
+  - log [ref=f4e138]
+  - log [ref=f4e139]
+  - log [ref=f4e140]
+  - log [ref=f4e141]
+  - log [ref=f4e142]
+  - log [ref=f4e143]
+  - log [ref=f4e144]
+  - log [ref=f4e145]
+  - log [ref=f4e146]
+  - log [ref=f4e147]
+  - log [ref=f4e148]
+  - log [ref=f4e149]
+  - log [ref=f4e150]
+  - log [ref=f4e151]
+  - log [ref=f4e152]
+  - log [ref=f4e153]
+  - log [ref=f4e154]
+  - log [ref=f4e155]
+  - log [ref=f4e156]
+  - log [ref=f4e157]
+  - log [ref=f4e158]
+  - log [ref=f4e159]
+  - log [ref=f4e160]
+  - log [ref=f4e161]
+  - log [ref=f4e162]
+  - log [ref=f4e163]
+  - status [ref=f4e164]

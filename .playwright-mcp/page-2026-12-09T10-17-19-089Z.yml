@@ -1,0 +1,219 @@
+- generic [ref=f27e5]:
+  - generic [ref=f27e8]:
+    - generic [ref=f27e15] [cursor=pointer]:
+      - img [aria-hidden] [ref=f27e16]: dashboard
+      - generic [ref=f27e17]: DashBoard
+    - generic [ref=f27e21] [cursor=pointer]:
+      - img [aria-hidden] [ref=f27e22]: support_agent
+      - generic [ref=f27e23]: Support Ticket
+    - generic [ref=f27e25]: Contact
+    - generic [ref=f27e36] [cursor=pointer]:
+      - img [aria-hidden] [ref=f27e37]: fiber_smart_record
+      - generic [ref=f27e38]: Support Ticket Automation
+    - generic [ref=f27e42] [cursor=pointer]:
+      - img [aria-hidden] [ref=f27e43]: chat
+      - generic [ref=f27e44]: WhatsApp Chat
+    - generic [ref=f27e48] [cursor=pointer]:
+      - img [aria-hidden] [ref=f27e49]: send_to_mobile
+      - generic [ref=f27e50]: Push Notifications
+    - generic [ref=f27e54] [cursor=pointer]:
+      - img [aria-hidden] [ref=f27e55]: calendar_month
+      - generic [ref=f27e56]: Google Calender
+    - generic [ref=f27e60] [cursor=pointer]:
+      - img [aria-hidden] [ref=f27e61]: bar_chart
+      - generic [ref=f27e62]: Reports
+    - generic [ref=f27e66] [cursor=pointer]:
+      - img [aria-hidden] [ref=f27e67]: person
+      - generic [ref=f27e68]: User
+    - generic [ref=f27e72] [cursor=pointer]:
+      - img [aria-hidden] [ref=f27e73]: groups
+      - generic [ref=f27e74]: CRM
+    - generic [ref=f27e78] [cursor=pointer]:
+      - img [aria-hidden] [ref=f27e79]: settings
+      - generic [ref=f27e80]: WhatsApp Setting
+    - generic [ref=f27e84] [cursor=pointer]:
+      - img [aria-hidden] [ref=f27e85]: group
+      - generic [ref=f27e86]: WhatsApp ContactGroup
+    - generic [ref=f27e90] [cursor=pointer]:
+      - img [aria-hidden] [ref=f27e91]: person
+      - generic [ref=f27e92]: WhatsApp Contact
+    - generic [ref=f27e96] [cursor=pointer]:
+      - img [aria-hidden] [ref=f27e97]: developer_board
+      - generic [ref=f27e98]: Template Screen
+    - generic [ref=f27e102] [cursor=pointer]:
+      - img [aria-hidden] [ref=f27e103]: list
+      - generic [ref=f27e104]: WhatsApp Message Logs
+    - generic [ref=f27e108] [cursor=pointer]:
+      - img [aria-hidden] [ref=f27e109]: reply_all
+      - generic [ref=f27e110]: Bot Replies List
+    - generic [ref=f27e114] [cursor=pointer]:
+      - img [aria-hidden] [ref=f27e115]: usb
+      - generic [ref=f27e116]: Bot Flows
+    - generic [ref=f27e120] [cursor=pointer]:
+      - img [aria-hidden] [ref=f27e121]: outlined_flag
+      - generic [ref=f27e122]: WhatsApp Campaign
+    - generic [ref=f27e126] [cursor=pointer]:
+      - img [aria-hidden] [ref=f27e127]: qr_code
+      - generic [ref=f27e128]: QR Code
+    - generic [ref=f27e132] [cursor=pointer]:
+      - img [aria-hidden] [ref=f27e133]: settings
+      - generic [ref=f27e134]: System
+    - generic [ref=f27e138] [cursor=pointer]:
+      - img [aria-hidden] [ref=f27e139]: diversity_3
+      - generic [ref=f27e140]: HR
+    - generic [ref=f27e144] [cursor=pointer]:
+      - img [aria-hidden] [ref=f27e145]: support_agent
+      - generic [ref=f27e146]: Support Ticket
+    - generic [ref=f27e150] [cursor=pointer]:
+      - img [aria-hidden] [ref=f27e151]: dynamic_feed
+      - generic [ref=f27e152]: Catalog
+  - generic [ref=f27e158]:
+    - generic [ref=f27e159]:
+      - button [ref=f27e160] [cursor=pointer]
+      - generic [ref=f27e166] [cursor=pointer]:
+        - img [aria-hidden] [ref=f27e167]: search
+        - generic [ref=f27e168]: Search Menu
+        - img [aria-hidden] [ref=f27e169]: arrow_drop_down
+      - generic [ref=f27e170]:
+        - generic [ref=f27e172]:
+          - button [ref=f27e173] [cursor=pointer]
+          - button "7" [ref=f27e178] [cursor=pointer]
+          - button [ref=f27e184] [cursor=pointer]
+          - button [ref=f27e189] [cursor=pointer]
+          - button [ref=f27e194] [cursor=pointer]:
+            - img [aria-hidden] [ref=f27e196]: chat
+          - button [ref=f27e197] [cursor=pointer]:
+            - img [aria-hidden] [ref=f27e199]: wb_sunny
+          - generic [ref=f27e200] [cursor=pointer]:
+            - img [aria-hidden] [ref=f27e202]: account_circle
+            - generic [ref=f27e204]:
+              - generic [ref=f27e205]: whatsappadmin
+              - generic [ref=f27e206]: ADMIN
+            - img [aria-hidden] [ref=f27e207]: expand_more
+        - generic [ref=f27e208]:
+          - generic [ref=f27e209]:
+            - generic [ref=f27e210]: What's new
+            - generic [ref=f27e211]:
+              - button [ref=f27e212] [cursor=pointer]:
+                - img [aria-hidden] [ref=f27e214]: search
+              - button [ref=f27e215] [cursor=pointer]:
+                - img [aria-hidden] [ref=f27e217]: close
+          - generic [ref=f27e220]:
+            - generic [ref=f27e221]:
+              - generic [ref=f27e222]: tags
+              - generic [ref=f27e223]: 30 July 2026
+            - heading "Tags Enhancement" [level=3] [ref=f27e224]
+            - paragraph [ref=f27e225]: The Tags field now supports multi-select in the Lead Detail page, allowing users to assign multiple tags to a lead for better organization and filtering.
+            - link "Tags – Features – Please click this link for more details. ›" [ref=f27e226] [cursor=pointer]:
+              - /url: https://docs.google.com/document/d/15_pz7cyHioEDG5qJ9tTBxL0_JNkyhKZM2O7AkfzEjwg/edit?usp=sharing
+            - generic [ref=f27e228]:
+              - button "😞" [ref=f27e229] [cursor=pointer]
+              - button "😐" [ref=f27e230] [cursor=pointer]
+              - button "😊" [ref=f27e231] [cursor=pointer]
+    - generic [ref=f27e1098]:
+      - generic [ref=f27e1101]:
+        - generic [ref=f27e1102]:
+          - img [aria-hidden] [ref=f27e1103]: play_circle
+          - generic [ref=f27e1104]: Need help? Watch demo video
+        - button "▶ Watch Demo" [ref=f27e1106] [cursor=pointer]
+      - generic [ref=f27e1109]:
+        - generic [ref=f27e1110]:
+          - generic [ref=f27e1111]:
+            - button [ref=f27e1112] [cursor=pointer]:
+              - img [aria-hidden] [ref=f27e1114]: keyboard_arrow_left
+            - text: Add Contact
+          - button "Save" [ref=f27e1116] [cursor=pointer]
+        - generic [ref=f27e1123]:
+          - generic [ref=f27e1124]: Add Contact
+          - generic [ref=f27e1126]:
+            - generic [ref=f27e1127]:
+              - generic [ref=f27e1131]:
+                - textbox "First Name" [ref=f27e1132]
+                - generic: First Name
+              - generic [ref=f27e1136]:
+                - textbox "Last Name" [ref=f27e1137]
+                - generic: Last Name
+            - generic [ref=f27e1138]:
+              - generic [ref=f27e1142] [cursor=pointer]:
+                - combobox "Country India" [ref=f27e1684]:
+                  - generic [ref=f27e1144]: India
+                - generic: Country
+              - generic [ref=f27e1152]:
+                - textbox "Mobile Number" [ref=f27e1153]: "7649283165"
+                - generic: Mobile Number *
+            - generic [ref=f27e1154]:
+              - generic [ref=f27e1158] [cursor=pointer]:
+                - combobox "Language Code" [ref=f27e1159]
+                - generic: Language Code
+              - generic [ref=f27e1168]:
+                - textbox "Email" [ref=f27e1169]
+                - generic: Email
+            - generic [ref=f27e1174] [cursor=pointer]:
+              - combobox "Contact Group" [expanded] [ref=f27e1175]:
+                - listbox "Contact Group" [ref=f27e1686]:
+                  - option [disabled] [aria-hidden] [ref=f27e1687]:
+                    - textbox [disabled] [active] [ref=f27e1691]:
+                      - /placeholder: Contact Group Search
+                  - option "test" [ref=f27e1692]
+                  - option "msg test" [ref=f27e1695]
+                  - option "B" [ref=f27e1698]
+                  - option "ttt" [ref=f27e1701]
+                  - option "ns" [ref=f27e1704]
+                  - option "crm" [ref=f27e1707]
+                  - option "affiliate 1" [ref=f27e1710]
+                  - option "Affiliate 2" [ref=f27e1713]
+                  - option "Affiliate 3" [ref=f27e1716]
+                  - option "Affiliate 4" [ref=f27e1719]
+                  - option "Affiliate 5" [ref=f27e1722]
+                  - option "All Affiliate" [ref=f27e1725]
+                  - option "Affiliate 6" [ref=f27e1728]
+                  - option "Wix form Affiliate" [ref=f27e1731]
+                  - option "Affiliate 7 (10 05 2025)" [ref=f27e1734]
+                  - option "Affiliate 8 (12 05 2025)" [ref=f27e1737]
+                  - option "Affiliate 9 (13 05 2025)" [ref=f27e1740]
+                  - option "Error message contact" [ref=f27e1743]
+                  - option "Database 1" [ref=f27e1746]
+                  - option "Affiliate 10 (19 05 2025)" [ref=f27e1749]
+                  - option "newaf" [ref=f27e1752]
+                  - option "affiliate test" [ref=f27e1755]
+                  - option "Affiliate 21 05 2025" [ref=f27e1758]
+                  - option "Affiliate Linkedin leads" [ref=f27e1761]
+                  - option "Affiliate 22 05 2025" [ref=f27e1764]
+                  - option "Affiliate 26 05 2025" [ref=f27e1767]
+                  - option "test" [ref=f27e1770]
+                  - option "Affiliate 28 05 2025" [ref=f27e1773]
+                  - option "Affiliate 30 05 2025" [ref=f27e1776]
+                  - option "tewst" [ref=f27e1779]
+                  - option "Affilate 02 06 2025" [ref=f27e1782]
+                  - option "Affiliate 03 06 2025" [ref=f27e1785]
+                  - option "Registration member" [ref=f27e1788]
+                  - option "Affliate 11 06 2025" [ref=f27e1791]
+                  - option "what test" [ref=f27e1794]
+                  - option "eee" [ref=f27e1797]
+                  - option "Linkedin leads" [ref=f27e1800]
+                  - option "New Linkedin and website leads" [ref=f27e1803]
+                  - option "test video" [ref=f27e1806]
+                  - option "Ak grp" [ref=f27e1809]
+                  - option "Independence day" [ref=f27e1812]
+                  - option "Trade center Leads" [ref=f27e1815]
+                  - option "ap" [ref=f27e1818]
+                  - option "whatsapp camp 1" [ref=f27e1821]
+                  - option "nel & AK" [ref=f27e1824]
+                  - option "whatsapp camp 2" [ref=f27e1827]
+                  - option "whatsapp camp 3" [ref=f27e1830]
+                  - option "5 contact test" [ref=f27e1833]
+                  - option "whatsapp camp 4" [ref=f27e1836]
+                  - option "whatsapp camp 5" [ref=f27e1839]
+                  - option "christmas" [ref=f27e1842]
+                  - option "test group" [ref=f27e1845]
+                  - option "header" [ref=f27e1848]
+                  - option "fares" [ref=f27e1851]
+                  - option "test" [ref=f27e1854]
+                  - option "g" [ref=f27e1857]
+                  - option "g" [ref=f27e1860]
+                  - option "g" [ref=f27e1863]
+                  - option "asa" [ref=f27e1866]
+                  - option "rgfer" [ref=f27e1869]
+                  - option "gtgtgtgtg" [ref=f27e1872]
+                  - option "testing team" [ref=f27e1875]
+              - generic: Contact Group

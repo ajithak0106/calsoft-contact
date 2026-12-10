@@ -1,0 +1,185 @@
+- generic [ref=f3e4]:
+  - generic [ref=f3e7]:
+    - generic [ref=f3e14] [cursor=pointer]:
+      - img [aria-hidden] [ref=f3e15]: dashboard
+      - generic [ref=f3e16]: DashBoard
+    - generic [ref=f3e20] [cursor=pointer]:
+      - img [aria-hidden] [ref=f3e21]: support_agent
+      - generic [ref=f3e22]: Support Ticket
+    - generic [ref=f3e24]: Contact
+    - generic [ref=f3e35] [cursor=pointer]:
+      - img [aria-hidden] [ref=f3e36]: fiber_smart_record
+      - generic [ref=f3e37]: Support Ticket Automation
+    - generic [ref=f3e41] [cursor=pointer]:
+      - img [aria-hidden] [ref=f3e42]: chat
+      - generic [ref=f3e43]: WhatsApp Chat
+    - generic [ref=f3e47] [cursor=pointer]:
+      - img [aria-hidden] [ref=f3e48]: send_to_mobile
+      - generic [ref=f3e49]: Push Notifications
+    - generic [ref=f3e53] [cursor=pointer]:
+      - img [aria-hidden] [ref=f3e54]: calendar_month
+      - generic [ref=f3e55]: Google Calender
+    - generic [ref=f3e59] [cursor=pointer]:
+      - img [aria-hidden] [ref=f3e60]: bar_chart
+      - generic [ref=f3e61]: Reports
+    - generic [ref=f3e65] [cursor=pointer]:
+      - img [aria-hidden] [ref=f3e66]: person
+      - generic [ref=f3e67]: User
+    - generic [ref=f3e71] [cursor=pointer]:
+      - img [aria-hidden] [ref=f3e72]: groups
+      - generic [ref=f3e73]: CRM
+    - generic [ref=f3e77] [cursor=pointer]:
+      - img [aria-hidden] [ref=f3e78]: settings
+      - generic [ref=f3e79]: WhatsApp Setting
+    - generic [ref=f3e83] [cursor=pointer]:
+      - img [aria-hidden] [ref=f3e84]: group
+      - generic [ref=f3e85]: WhatsApp ContactGroup
+    - generic [ref=f3e89] [cursor=pointer]:
+      - img [aria-hidden] [ref=f3e90]: person
+      - generic [ref=f3e91]: WhatsApp Contact
+    - generic [ref=f3e95] [cursor=pointer]:
+      - img [aria-hidden] [ref=f3e96]: developer_board
+      - generic [ref=f3e97]: Template Screen
+    - generic [ref=f3e101] [cursor=pointer]:
+      - img [aria-hidden] [ref=f3e102]: list
+      - generic [ref=f3e103]: WhatsApp Message Logs
+    - generic [ref=f3e107] [cursor=pointer]:
+      - img [aria-hidden] [ref=f3e108]: reply_all
+      - generic [ref=f3e109]: Bot Replies List
+    - generic [ref=f3e113] [cursor=pointer]:
+      - img [aria-hidden] [ref=f3e114]: usb
+      - generic [ref=f3e115]: Bot Flows
+    - generic [ref=f3e119] [cursor=pointer]:
+      - img [aria-hidden] [ref=f3e120]: outlined_flag
+      - generic [ref=f3e121]: WhatsApp Campaign
+    - generic [ref=f3e125] [cursor=pointer]:
+      - img [aria-hidden] [ref=f3e126]: qr_code
+      - generic [ref=f3e127]: QR Code
+    - generic [ref=f3e131] [cursor=pointer]:
+      - img [aria-hidden] [ref=f3e132]: settings
+      - generic [ref=f3e133]: System
+    - generic [ref=f3e137] [cursor=pointer]:
+      - img [aria-hidden] [ref=f3e138]: diversity_3
+      - generic [ref=f3e139]: HR
+    - generic [ref=f3e143] [cursor=pointer]:
+      - img [aria-hidden] [ref=f3e144]: support_agent
+      - generic [ref=f3e145]: Support Ticket
+    - generic [ref=f3e149] [cursor=pointer]:
+      - img [aria-hidden] [ref=f3e150]: dynamic_feed
+      - generic [ref=f3e151]: Catalog
+  - generic [ref=f3e157]:
+    - generic [ref=f3e158]:
+      - button [ref=f3e159] [cursor=pointer]
+      - generic [ref=f3e165] [cursor=pointer]:
+        - img [aria-hidden] [ref=f3e166]: search
+        - generic [ref=f3e167]: Search Menu
+        - img [aria-hidden] [ref=f3e168]: arrow_drop_down
+      - generic [ref=f3e169]:
+        - generic [ref=f3e171]:
+          - button [ref=f3e172] [cursor=pointer]
+          - button "6" [ref=f3e177] [cursor=pointer]
+          - button [ref=f3e183] [cursor=pointer]
+          - button [ref=f3e188] [cursor=pointer]
+          - button [ref=f3e193] [cursor=pointer]:
+            - img [aria-hidden] [ref=f3e195]: chat
+          - button [ref=f3e196] [cursor=pointer]:
+            - img [aria-hidden] [ref=f3e198]: wb_sunny
+          - generic [ref=f3e199] [cursor=pointer]:
+            - img [aria-hidden] [ref=f3e201]: account_circle
+            - generic [ref=f3e203]:
+              - generic [ref=f3e204]: whatsappadmin
+              - generic [ref=f3e205]: ADMIN
+            - img [aria-hidden] [ref=f3e206]: expand_more
+        - generic [ref=f3e207]:
+          - generic [ref=f3e208]:
+            - generic [ref=f3e209]: What's new
+            - generic [ref=f3e210]:
+              - button [ref=f3e211] [cursor=pointer]:
+                - img [aria-hidden] [ref=f3e213]: search
+              - button [ref=f3e214] [cursor=pointer]:
+                - img [aria-hidden] [ref=f3e216]: close
+          - generic [ref=f3e219]:
+            - generic [ref=f3e220]:
+              - generic [ref=f3e221]: tags
+              - generic [ref=f3e222]: 30 July 2026
+            - heading "Tags Enhancement" [level=3] [ref=f3e223]
+            - paragraph [ref=f3e224]: The Tags field now supports multi-select in the Lead Detail page, allowing users to assign multiple tags to a lead for better organization and filtering.
+            - link "Tags – Features – Please click this link for more details. ›" [ref=f3e225] [cursor=pointer]:
+              - /url: https://docs.google.com/document/d/15_pz7cyHioEDG5qJ9tTBxL0_JNkyhKZM2O7AkfzEjwg/edit?usp=sharing
+            - generic [ref=f3e227]:
+              - button "😞" [ref=f3e228] [cursor=pointer]
+              - button "😐" [ref=f3e229] [cursor=pointer]
+              - button "😊" [ref=f3e230] [cursor=pointer]
+    - generic [ref=f3e236]:
+      - generic [ref=f3e239]:
+        - generic [ref=f3e240]:
+          - img [aria-hidden] [ref=f3e241]: play_circle
+          - generic [ref=f3e242]: Need help? Watch demo video
+        - button "▶ Watch Demo" [ref=f3e244] [cursor=pointer]
+      - main [ref=f3e248]:
+        - generic [ref=f3e249]:
+          - generic [ref=f3e250]:
+            - heading "Whatsapp Contacts" [level=2] [ref=f3e252]
+            - generic [ref=f3e253]:
+              - button "Refresh" [ref=f3e254] [cursor=pointer]:
+                - img [aria-hidden] [ref=f3e255]: refresh
+                - text: Refresh
+              - button "Add Contact" [ref=f3e256] [cursor=pointer]:
+                - img [aria-hidden] [ref=f3e257]: add
+                - text: Add Contact
+              - button "Import-Excel" [ref=f3e258] [cursor=pointer]:
+                - img [aria-hidden] [ref=f3e259]: cloud_upload
+                - text: Import-Excel
+              - generic [ref=f3e260] [cursor=pointer]:
+                - img [aria-hidden] [ref=f3e261]: cloud_download
+                - generic [ref=f3e262]: Download Template
+              - button "Download" [ref=f3e263] [cursor=pointer]:
+                - img [aria-hidden] [ref=f3e264]: download
+                - text: Download
+          - generic [ref=f3e268]:
+            - button [ref=f3e269] [cursor=pointer]:
+              - img [aria-hidden] [ref=f3e271]: layers
+            - button "Bulk actions" [ref=f3e272] [cursor=pointer]
+            - button "Filter" [ref=f3e273] [cursor=pointer]:
+              - img [aria-hidden] [ref=f3e274]: filter_list
+            - button "Filter by Columns" [ref=f3e276] [cursor=pointer]
+            - button "Delete All" [ref=f3e277] [cursor=pointer]:
+              - img [aria-hidden] [ref=f3e278]: delete_forever
+              - text: Delete All
+          - generic [ref=f3e280]:
+            - table [ref=f3e282]:
+              - rowgroup [ref=f3e283]:
+                - row [ref=f3e284] [cursor=pointer]:
+                  - columnheader "select" [ref=f3e285]:
+                    - button "select" [ref=f3e286]
+                  - columnheader "First Name" [ref=f3e294]:
+                    - button "First Name" [ref=f3e295]
+                  - columnheader "Last Name" [ref=f3e303]:
+                    - button "Last Name" [ref=f3e304]
+                  - columnheader "Email" [ref=f3e312]:
+                    - button "Email" [ref=f3e313]
+                  - columnheader "Whatsapp Phone Number" [ref=f3e321]:
+                    - button "Whatsapp Phone Number" [ref=f3e322]
+                  - columnheader "Language Code" [ref=f3e330]:
+                    - button "Language Code" [ref=f3e331]
+                  - columnheader "Created Date" [ref=f3e339]:
+                    - button "Created Date" [ref=f3e340]
+                  - columnheader "Updated Date" [ref=f3e348]:
+                    - button "Updated Date" [ref=f3e349]
+                  - columnheader "Created By" [ref=f3e357]:
+                    - button "Created By" [ref=f3e358]
+                  - columnheader "Updated By" [ref=f3e366]:
+                    - button "Updated By" [ref=f3e367]
+                  - columnheader "Action" [ref=f3e375]
+              - rowgroup
+            - group [ref=f3e376]:
+              - generic [ref=f3e378]:
+                - generic [ref=f3e379]:
+                  - generic [ref=f3e380]: "Items per page:"
+                  - generic [ref=f3e381]: "10"
+                - generic [ref=f3e382]:
+                  - generic [ref=f3e383]: 0 of 0
+                  - button "First page" [disabled] [ref=f3e384]
+                  - button "Previous page" [disabled] [ref=f3e388]
+                  - button "Next page" [disabled] [ref=f3e392]
+                  - button "Last page" [disabled] [ref=f3e396]

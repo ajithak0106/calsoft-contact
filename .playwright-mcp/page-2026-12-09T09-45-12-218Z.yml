@@ -1,0 +1,406 @@
+- generic [ref=f22e4]:
+  - generic [ref=f22e7]:
+    - generic [ref=f22e14] [cursor=pointer]:
+      - img [aria-hidden] [ref=f22e15]: dashboard
+      - generic [ref=f22e16]: DashBoard
+    - generic [ref=f22e20] [cursor=pointer]:
+      - img [aria-hidden] [ref=f22e21]: support_agent
+      - generic [ref=f22e22]: Support Ticket
+    - generic [ref=f22e24]: Contact
+    - generic [ref=f22e33] [cursor=pointer]:
+      - img [aria-hidden] [ref=f22e34]: fiber_smart_record
+      - generic [ref=f22e35]: Support Ticket Automation
+    - generic [ref=f22e39] [cursor=pointer]:
+      - img [aria-hidden] [ref=f22e40]: chat
+      - generic [ref=f22e41]: WhatsApp Chat
+    - generic [ref=f22e45] [cursor=pointer]:
+      - img [aria-hidden] [ref=f22e46]: send_to_mobile
+      - generic [ref=f22e47]: Push Notifications
+    - generic [ref=f22e51] [cursor=pointer]:
+      - img [aria-hidden] [ref=f22e52]: calendar_month
+      - generic [ref=f22e53]: Google Calender
+    - generic [ref=f22e57] [cursor=pointer]:
+      - img [aria-hidden] [ref=f22e58]: bar_chart
+      - generic [ref=f22e59]: Reports
+    - generic [ref=f22e63] [cursor=pointer]:
+      - img [aria-hidden] [ref=f22e64]: person
+      - generic [ref=f22e65]: User
+    - generic [ref=f22e69] [cursor=pointer]:
+      - img [aria-hidden] [ref=f22e70]: groups
+      - generic [ref=f22e71]: CRM
+    - generic [ref=f22e75] [cursor=pointer]:
+      - img [aria-hidden] [ref=f22e76]: settings
+      - generic [ref=f22e77]: WhatsApp Setting
+    - generic [ref=f22e81] [cursor=pointer]:
+      - img [aria-hidden] [ref=f22e82]: group
+      - generic [ref=f22e83]: WhatsApp ContactGroup
+    - generic [ref=f22e87] [cursor=pointer]:
+      - img [aria-hidden] [ref=f22e88]: person
+      - generic [ref=f22e89]: WhatsApp Contact
+    - generic [ref=f22e93] [cursor=pointer]:
+      - img [aria-hidden] [ref=f22e94]: developer_board
+      - generic [ref=f22e95]: Template Screen
+    - generic [ref=f22e99] [cursor=pointer]:
+      - img [aria-hidden] [ref=f22e100]: list
+      - generic [ref=f22e101]: WhatsApp Message Logs
+    - generic [ref=f22e105] [cursor=pointer]:
+      - img [aria-hidden] [ref=f22e106]: reply_all
+      - generic [ref=f22e107]: Bot Replies List
+    - generic [ref=f22e111] [cursor=pointer]:
+      - img [aria-hidden] [ref=f22e112]: usb
+      - generic [ref=f22e113]: Bot Flows
+    - generic [ref=f22e117] [cursor=pointer]:
+      - img [aria-hidden] [ref=f22e118]: outlined_flag
+      - generic [ref=f22e119]: WhatsApp Campaign
+    - generic [ref=f22e123] [cursor=pointer]:
+      - img [aria-hidden] [ref=f22e124]: qr_code
+      - generic [ref=f22e125]: QR Code
+    - generic [ref=f22e129] [cursor=pointer]:
+      - img [aria-hidden] [ref=f22e130]: settings
+      - generic [ref=f22e131]: System
+    - generic [ref=f22e135] [cursor=pointer]:
+      - img [aria-hidden] [ref=f22e136]: diversity_3
+      - generic [ref=f22e137]: HR
+    - generic [ref=f22e141] [cursor=pointer]:
+      - img [aria-hidden] [ref=f22e142]: support_agent
+      - generic [ref=f22e143]: Support Ticket
+    - generic [ref=f22e147] [cursor=pointer]:
+      - img [aria-hidden] [ref=f22e148]: dynamic_feed
+      - generic [ref=f22e149]: Catalog
+  - generic [ref=f22e153]:
+    - generic [ref=f22e154]:
+      - button [ref=f22e155] [cursor=pointer]
+      - generic [ref=f22e159] [cursor=pointer]:
+        - img [aria-hidden] [ref=f22e160]: search
+        - generic [ref=f22e161]: Search Menu
+        - img [aria-hidden] [ref=f22e162]: arrow_drop_down
+      - generic [ref=f22e163]:
+        - generic [ref=f22e165]:
+          - button [ref=f22e166] [cursor=pointer]
+          - button "7" [ref=f22e384] [cursor=pointer]
+          - button [ref=f22e172] [cursor=pointer]
+          - button [ref=f22e175] [cursor=pointer]
+          - button [ref=f22e178] [cursor=pointer]:
+            - img [aria-hidden] [ref=f22e180]: chat
+          - button [ref=f22e181] [cursor=pointer]:
+            - img [aria-hidden] [ref=f22e183]: wb_sunny
+          - generic [ref=f22e184] [cursor=pointer]:
+            - img [aria-hidden] [ref=f22e186]: account_circle
+            - generic [ref=f22e188]:
+              - generic [ref=f22e189]: whatsappadmin
+              - generic [ref=f22e190]: ADMIN
+            - img [aria-hidden] [ref=f22e191]: expand_more
+        - generic [ref=f22e192]:
+          - generic [ref=f22e193]:
+            - generic [ref=f22e194]: What's new
+            - generic [ref=f22e195]:
+              - button [ref=f22e196] [cursor=pointer]:
+                - img [aria-hidden] [ref=f22e198]: search
+              - button [ref=f22e199] [cursor=pointer]:
+                - img [aria-hidden] [ref=f22e201]: close
+          - generic [ref=f22e393]:
+            - generic [ref=f22e394]:
+              - generic [ref=f22e395]: tags
+              - generic [ref=f22e396]: 30 July 2026
+            - heading "Tags Enhancement" [level=3] [ref=f22e397]
+            - paragraph [ref=f22e398]: The Tags field now supports multi-select in the Lead Detail page, allowing users to assign multiple tags to a lead for better organization and filtering.
+            - link "Tags – Features – Please click this link for more details. ›" [ref=f22e399] [cursor=pointer]:
+              - /url: https://docs.google.com/document/d/15_pz7cyHioEDG5qJ9tTBxL0_JNkyhKZM2O7AkfzEjwg/edit?usp=sharing
+            - generic [ref=f22e401]:
+              - button "😞" [ref=f22e402] [cursor=pointer]
+              - button "😐" [ref=f22e403] [cursor=pointer]
+              - button "😊" [ref=f22e404] [cursor=pointer]
+    - generic [ref=f22e211]:
+      - generic [ref=f22e214]:
+        - generic [ref=f22e215]:
+          - img [aria-hidden] [ref=f22e216]: play_circle
+          - generic [ref=f22e217]: Need help? Watch demo video
+        - button "▶ Watch Demo" [ref=f22e219] [cursor=pointer]
+      - main [ref=f22e223]:
+        - generic [ref=f22e224]:
+          - generic [ref=f22e225]:
+            - heading "Whatsapp Contacts" [level=2] [ref=f22e227]
+            - generic [ref=f22e228]:
+              - button "Refresh" [ref=f22e229] [cursor=pointer]:
+                - img [aria-hidden] [ref=f22e230]: refresh
+                - text: Refresh
+              - button "Add Contact" [ref=f22e231] [cursor=pointer]:
+                - img [aria-hidden] [ref=f22e232]: add
+                - text: Add Contact
+              - button "Import-Excel" [ref=f22e233] [cursor=pointer]:
+                - img [aria-hidden] [ref=f22e234]: cloud_upload
+                - text: Import-Excel
+              - generic [ref=f22e235] [cursor=pointer]:
+                - img [aria-hidden] [ref=f22e236]: cloud_download
+                - generic [ref=f22e237]: Download Template
+              - button "Download" [ref=f22e238] [cursor=pointer]:
+                - img [aria-hidden] [ref=f22e239]: download
+                - text: Download
+          - generic [ref=f22e243]:
+            - button [ref=f22e244] [cursor=pointer]:
+              - img [aria-hidden] [ref=f22e246]: layers
+            - button "Bulk actions" [ref=f22e247] [cursor=pointer]
+            - button "Filter" [ref=f22e248] [cursor=pointer]:
+              - img [aria-hidden] [ref=f22e249]: filter_list
+            - button "Filter by Columns" [ref=f22e251] [cursor=pointer]
+            - button "Delete All" [ref=f22e252] [cursor=pointer]:
+              - img [aria-hidden] [ref=f22e253]: delete_forever
+              - text: Delete All
+          - generic [ref=f22e255]:
+            - table [ref=f22e257]:
+              - rowgroup [ref=f22e258]:
+                - row [ref=f22e259] [cursor=pointer]:
+                  - columnheader "select" [ref=f22e260]:
+                    - button "select" [ref=f22e261]
+                  - columnheader "First Name" [ref=f22e269]:
+                    - button "First Name" [ref=f22e270]
+                  - columnheader "Last Name" [ref=f22e278]:
+                    - button "Last Name" [ref=f22e279]
+                  - columnheader "Email" [ref=f22e287]:
+                    - button "Email" [ref=f22e288]
+                  - columnheader "Whatsapp Phone Number" [ref=f22e296]:
+                    - button "Whatsapp Phone Number" [ref=f22e297]
+                  - columnheader "Language Code" [ref=f22e305]:
+                    - button "Language Code" [ref=f22e306]
+                  - columnheader "Created Date" [ref=f22e314]:
+                    - button "Created Date" [ref=f22e315]
+                  - columnheader "Updated Date" [ref=f22e323]:
+                    - button "Updated Date" [ref=f22e324]
+                  - columnheader "Created By" [ref=f22e332]:
+                    - button "Created By" [ref=f22e333]
+                  - columnheader "Updated By" [ref=f22e341]:
+                    - button "Updated By" [ref=f22e342]
+                  - columnheader "Action" [ref=f22e350]
+              - rowgroup [ref=f22e405]:
+                - row [ref=f22e406] [cursor=pointer]:
+                  - cell [ref=f22e407]:
+                    - checkbox "select row 225961" [ref=f22e414]
+                  - cell "(No Name)" [ref=f22e415]
+                  - cell "(No Name)" [ref=f22e421]
+                  - cell [ref=f22e427]
+                  - cell "7439200645" [ref=f22e429]
+                  - cell [ref=f22e435]
+                  - cell "Dec 9, 2026, 3:08:41 PM" [ref=f22e436]
+                  - cell "Dec 9, 2026, 3:08:41 PM" [ref=f22e442]
+                  - cell "whatsappadmin@gmail.com" [ref=f22e448]
+                  - cell "whatsappadmin@gmail.com" [ref=f22e452]
+                  - cell [ref=f22e456]:
+                    - generic [ref=f22e460]:
+                      - button "Send Template" [ref=f22e461]:
+                        - img [aria-hidden] [ref=f22e463]: send
+                      - button "Chat" [ref=f22e464]:
+                        - img [aria-hidden] [ref=f22e466]: chat
+                      - button "Edit" [ref=f22e467]:
+                        - img [aria-hidden] [ref=f22e469]: edit
+                      - button "Delete" [ref=f22e470]:
+                        - img [aria-hidden] [ref=f22e472]: delete
+                - row [ref=f22e473] [cursor=pointer]:
+                  - cell [ref=f22e474]:
+                    - checkbox "select row 225950" [ref=f22e481]
+                  - cell "Regression" [ref=f22e482]
+                  - cell "(No Name)" [ref=f22e488]
+                  - cell [ref=f22e494]
+                  - cell "917439200645" [ref=f22e496]
+                  - cell [ref=f22e502]
+                  - cell "Dec 9, 2026, 2:48:31 PM" [ref=f22e503]
+                  - cell "Dec 9, 2026, 2:48:31 PM" [ref=f22e509]
+                  - cell "whatsappadmin@gmail.com" [ref=f22e515]
+                  - cell "whatsappadmin@gmail.com" [ref=f22e519]
+                  - cell [ref=f22e523]:
+                    - generic [ref=f22e527]:
+                      - button "Send Template" [ref=f22e528]:
+                        - img [aria-hidden] [ref=f22e530]: send
+                      - button "Chat" [ref=f22e531]:
+                        - img [aria-hidden] [ref=f22e533]: chat
+                      - button "Edit" [ref=f22e534]:
+                        - img [aria-hidden] [ref=f22e536]: edit
+                      - button "Delete" [ref=f22e537]:
+                        - img [aria-hidden] [ref=f22e539]: delete
+                - row [ref=f22e540] [cursor=pointer]:
+                  - cell [ref=f22e541]:
+                    - checkbox "select row 225949" [ref=f22e548]
+                  - cell "(No Name)" [ref=f22e549]
+                  - cell "(No Name)" [ref=f22e555]
+                  - cell [ref=f22e561]
+                  - cell "917897983247" [ref=f22e563]
+                  - cell [ref=f22e569]
+                  - cell "Dec 9, 2026, 2:48:27 PM" [ref=f22e570]
+                  - cell "Dec 9, 2026, 2:48:27 PM" [ref=f22e576]
+                  - cell "whatsappadmin@gmail.com" [ref=f22e582]
+                  - cell "whatsappadmin@gmail.com" [ref=f22e586]
+                  - cell [ref=f22e590]:
+                    - generic [ref=f22e594]:
+                      - button "Send Template" [ref=f22e595]:
+                        - img [aria-hidden] [ref=f22e597]: send
+                      - button "Chat" [ref=f22e598]:
+                        - img [aria-hidden] [ref=f22e600]: chat
+                      - button "Edit" [ref=f22e601]:
+                        - img [aria-hidden] [ref=f22e603]: edit
+                      - button "Delete" [ref=f22e604]:
+                        - img [aria-hidden] [ref=f22e606]: delete
+                - row [ref=f22e607] [cursor=pointer]:
+                  - cell [ref=f22e608]:
+                    - checkbox "select row 225948" [ref=f22e615]
+                  - cell "(No Name)" [ref=f22e616]
+                  - cell "(No Name)" [ref=f22e622]
+                  - cell [ref=f22e628]
+                  - cell "917618878481" [ref=f22e630]
+                  - cell [ref=f22e636]
+                  - cell "Dec 9, 2026, 2:48:16 PM" [ref=f22e637]
+                  - cell "Dec 9, 2026, 2:48:16 PM" [ref=f22e643]
+                  - cell "whatsappadmin@gmail.com" [ref=f22e649]
+                  - cell "whatsappadmin@gmail.com" [ref=f22e653]
+                  - cell [ref=f22e657]:
+                    - generic [ref=f22e661]:
+                      - button "Send Template" [ref=f22e662]:
+                        - img [aria-hidden] [ref=f22e664]: send
+                      - button "Chat" [ref=f22e665]:
+                        - img [aria-hidden] [ref=f22e667]: chat
+                      - button "Edit" [ref=f22e668]:
+                        - img [aria-hidden] [ref=f22e670]: edit
+                      - button "Delete" [ref=f22e671]:
+                        - img [aria-hidden] [ref=f22e673]: delete
+                - row [ref=f22e674] [cursor=pointer]:
+                  - cell [ref=f22e675]:
+                    - checkbox "select row 225946" [ref=f22e682]
+                  - cell "Saved" [ref=f22e683]
+                  - cell "Details" [ref=f22e689]
+                  - cell "contact-7346552150@example.com" [ref=f22e695]
+                  - cell "917346552150" [ref=f22e701]
+                  - cell "en" [ref=f22e707]
+                  - cell "Dec 8, 2026, 6:52:14 PM" [ref=f22e713]
+                  - cell "Dec 8, 2026, 6:52:14 PM" [ref=f22e719]
+                  - cell "whatsappadmin@gmail.com" [ref=f22e725]
+                  - cell "whatsappadmin@gmail.com" [ref=f22e729]
+                  - cell [ref=f22e733]:
+                    - generic [ref=f22e737]:
+                      - button "Send Template" [ref=f22e738]:
+                        - img [aria-hidden] [ref=f22e740]: send
+                      - button "Chat" [ref=f22e741]:
+                        - img [aria-hidden] [ref=f22e743]: chat
+                      - button "Edit" [ref=f22e744]:
+                        - img [aria-hidden] [ref=f22e746]: edit
+                      - button "Delete" [ref=f22e747]:
+                        - img [aria-hidden] [ref=f22e749]: delete
+                - row [ref=f22e750] [cursor=pointer]:
+                  - cell [ref=f22e751]:
+                    - checkbox "select row 225945" [ref=f22e758]
+                  - cell "NewContact" [ref=f22e759]
+                  - cell "(No Name)" [ref=f22e765]
+                  - cell [ref=f22e771]
+                  - cell "917546976093" [ref=f22e773]
+                  - cell [ref=f22e779]
+                  - cell "Dec 8, 2026, 6:52:09 PM" [ref=f22e780]
+                  - cell "Dec 8, 2026, 6:52:09 PM" [ref=f22e786]
+                  - cell "whatsappadmin@gmail.com" [ref=f22e792]
+                  - cell "whatsappadmin@gmail.com" [ref=f22e796]
+                  - cell [ref=f22e800]:
+                    - generic [ref=f22e804]:
+                      - button "Send Template" [ref=f22e805]:
+                        - img [aria-hidden] [ref=f22e807]: send
+                      - button "Chat" [ref=f22e808]:
+                        - img [aria-hidden] [ref=f22e810]: chat
+                      - button "Edit" [ref=f22e811]:
+                        - img [aria-hidden] [ref=f22e813]: edit
+                      - button "Delete" [ref=f22e814]:
+                        - img [aria-hidden] [ref=f22e816]: delete
+                - row [ref=f22e817] [cursor=pointer]:
+                  - cell [ref=f22e818]:
+                    - checkbox "select row 225944" [ref=f22e825]
+                  - cell "(No Name)" [ref=f22e826]
+                  - cell "(No Name)" [ref=f22e832]
+                  - cell [ref=f22e838]
+                  - cell "917937934482" [ref=f22e840]
+                  - cell [ref=f22e846]
+                  - cell "Dec 8, 2026, 6:52:06 PM" [ref=f22e847]
+                  - cell "Dec 8, 2026, 6:52:06 PM" [ref=f22e853]
+                  - cell "whatsappadmin@gmail.com" [ref=f22e859]
+                  - cell "whatsappadmin@gmail.com" [ref=f22e863]
+                  - cell [ref=f22e867]:
+                    - generic [ref=f22e871]:
+                      - button "Send Template" [ref=f22e872]:
+                        - img [aria-hidden] [ref=f22e874]: send
+                      - button "Chat" [ref=f22e875]:
+                        - img [aria-hidden] [ref=f22e877]: chat
+                      - button "Edit" [ref=f22e878]:
+                        - img [aria-hidden] [ref=f22e880]: edit
+                      - button "Delete" [ref=f22e881]:
+                        - img [aria-hidden] [ref=f22e883]: delete
+                - row [ref=f22e884] [cursor=pointer]:
+                  - cell [ref=f22e885]:
+                    - checkbox "select row 225943" [ref=f22e892]
+                  - cell "(No Name)" [ref=f22e893]
+                  - cell "(No Name)" [ref=f22e899]
+                  - cell [ref=f22e905]
+                  - cell "917492968295" [ref=f22e907]
+                  - cell [ref=f22e913]
+                  - cell "Dec 8, 2026, 6:50:47 PM" [ref=f22e914]
+                  - cell "Dec 8, 2026, 6:50:47 PM" [ref=f22e920]
+                  - cell "whatsappadmin@gmail.com" [ref=f22e926]
+                  - cell "whatsappadmin@gmail.com" [ref=f22e930]
+                  - cell [ref=f22e934]:
+                    - generic [ref=f22e938]:
+                      - button "Send Template" [ref=f22e939]:
+                        - img [aria-hidden] [ref=f22e941]: send
+                      - button "Chat" [ref=f22e942]:
+                        - img [aria-hidden] [ref=f22e944]: chat
+                      - button "Edit" [ref=f22e945]:
+                        - img [aria-hidden] [ref=f22e947]: edit
+                      - button "Delete" [ref=f22e948]:
+                        - img [aria-hidden] [ref=f22e950]: delete
+                - row [ref=f22e951] [cursor=pointer]:
+                  - cell [ref=f22e952]:
+                    - checkbox "select row 225942" [ref=f22e959]
+                  - cell "(No Name)" [ref=f22e960]
+                  - cell "(No Name)" [ref=f22e966]
+                  - cell [ref=f22e972]
+                  - cell "917492968295" [ref=f22e974]
+                  - cell [ref=f22e980]
+                  - cell "Dec 8, 2026, 6:50:45 PM" [ref=f22e981]
+                  - cell "Dec 8, 2026, 6:50:45 PM" [ref=f22e987]
+                  - cell "whatsappadmin@gmail.com" [ref=f22e993]
+                  - cell "whatsappadmin@gmail.com" [ref=f22e997]
+                  - cell [ref=f22e1001]:
+                    - generic [ref=f22e1005]:
+                      - button "Send Template" [ref=f22e1006]:
+                        - img [aria-hidden] [ref=f22e1008]: send
+                      - button "Chat" [ref=f22e1009]:
+                        - img [aria-hidden] [ref=f22e1011]: chat
+                      - button "Edit" [ref=f22e1012]:
+                        - img [aria-hidden] [ref=f22e1014]: edit
+                      - button "Delete" [ref=f22e1015]:
+                        - img [aria-hidden] [ref=f22e1017]: delete
+                - row [ref=f22e1018] [cursor=pointer]:
+                  - cell [ref=f22e1019]:
+                    - checkbox "select row 225941" [ref=f22e1026]
+                  - cell "(No Name)" [ref=f22e1027]
+                  - cell "(No Name)" [ref=f22e1033]
+                  - cell "contact-7501803692@example.com" [ref=f22e1039]
+                  - cell "917501803692" [ref=f22e1045]
+                  - cell [ref=f22e1051]
+                  - cell "Dec 8, 2026, 6:48:16 PM" [ref=f22e1052]
+                  - cell "Dec 8, 2026, 6:48:16 PM" [ref=f22e1058]
+                  - cell "whatsappadmin@gmail.com" [ref=f22e1064]
+                  - cell "whatsappadmin@gmail.com" [ref=f22e1068]
+                  - cell [ref=f22e1072]:
+                    - generic [ref=f22e1076]:
+                      - button "Send Template" [ref=f22e1077]:
+                        - img [aria-hidden] [ref=f22e1079]: send
+                      - button "Chat" [ref=f22e1080]:
+                        - img [aria-hidden] [ref=f22e1082]: chat
+                      - button "Edit" [ref=f22e1083]:
+                        - img [aria-hidden] [ref=f22e1085]: edit
+                      - button "Delete" [ref=f22e1086]:
+                        - img [aria-hidden] [ref=f22e1088]: delete
+            - group [ref=f22e351]:
+              - generic [ref=f22e353]:
+                - generic [ref=f22e354]:
+                  - generic [ref=f22e355]: "Items per page:"
+                  - combobox "Items per page:" [ref=f22e1093] [cursor=pointer]:
+                    - generic [ref=f22e1094]: "10"
+                - generic [ref=f22e357]:
+                  - generic [ref=f22e358]: 1 – 10 of 11016
+                  - button "First page" [disabled] [ref=f22e359]
+                  - button "Previous page" [disabled] [ref=f22e363]
+                  - button "Next page" [ref=f22e367] [cursor=pointer]
+                  - button "Last page" [ref=f22e371] [cursor=pointer]

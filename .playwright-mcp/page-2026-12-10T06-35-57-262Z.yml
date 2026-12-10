@@ -1,0 +1,6 @@
+- generic [ref=f1e8]:
+  - img [aria-hidden] [ref=f1e9]: warning
+  - heading "Logged In by another device" [level=1] [ref=f1e10]
+  - heading "Somebody logged in with this account on another device." [level=6] [ref=f1e11]
+  - generic [ref=f1e12]: Auto redirect to sign-in in 60 seconds
+  - button "Sign Out Now" [ref=f1e13] [cursor=pointer]
